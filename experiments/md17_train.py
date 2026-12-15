@@ -100,7 +100,8 @@ def run(rank, world_size, args):
             # print(f'Start epoch {epoch}')
             progress_bar.set_description(f"Epoch {epoch}")
         denoise_network.train()
-        sampler_train.set_epoch(epoch)
+        if sampler_train is not None:
+            sampler_train.set_epoch(epoch)
 
         # Training
 
@@ -358,7 +359,7 @@ def main():
     parser = argparse.ArgumentParser(description='GeoTDM')
     parser.add_argument('--train_yaml_file', type=str, help='path of the train yaml file',
                         default='configs/md17_train.yaml')
-    parser.add_argument('--local_rank', type=int, default=0)
+    parser.add_argument('--local_rank', '--local-rank', type=int, default=0)
 
     args = parser.parse_args()
     print(args)
