@@ -1,0 +1,22 @@
+# Python 3.13 environment (README lists the original python 3.8 versions)
+# Install: uv pip install --python .venv -r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cu128
+--find-links https://data.pyg.org/whl/torch-2.8.0+cu128.html
+torch==2.8.0+cu128
+torch-geometric>=2.6
+torch-scatter==2.1.2+pt28cu128
+torch-sparse==0.6.18+pt28cu128
+torchmetrics
+torch-kmeans
+numpy
+scipy
+scikit-learn
+networkx
+pandas
+matplotlib
+joblib
+einops
+easydict
+pyyaml
+tqdm
+wandb
