@@ -126,6 +126,7 @@ celerybeat.pid
 # Environments
 .env
 .venv
+.mineru
 env/
 venv/
 ENV/
@@ -170,3 +171,10 @@ cython_debug/
 
 # Agent
 .agent/
+.network/
+logs/
+outputs/
+
+# MinerU runtime artifacts
+.mineru-service.lock
+blobs/

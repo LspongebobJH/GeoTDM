@@ -1,0 +1,6102 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.4.6"
+    },
+    "document": {
+      "created_at": "2024-10-18T00:22:45Z",
+      "modified_at": "2024-10-18T00:22:45Z",
+      "creator_application": "LaTeX with hyperref",
+      "producer_application": "pdfTeX-1.40.25",
+      "page_count": 29,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "standard",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 10,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 24,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 25,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 26,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 27,
+          "width_pt": 612,
+          "height_pt": 792
+        },
+        {
+          "page_idx": 28,
+          "width_pt": 612,
+          "height_pt": 792
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "ref_text",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.092,
+            0.828,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[14] Agrim Gupta, Justin Johnson, Li Fei-Fei, Silvio Savarese, and Alexandre Alahi. Social gan: Socially acceptable trajectories with generative adversarial networks. In Proceedings of the IEEE conference on computer vision and pattern recognition, pages 2255–2264, 2018. 7, 8, 9, 22"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 1,
+          "bbox": [
+            0.174,
+            0.151,
+            0.827,
+            0.207
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[15] Jiaqi Han, Wenbing Huang, Hengbo Ma, Jiachen Li, Joshua B. Tenenbaum, and Chuang Gan. Learning physical dynamics with subequivariant graph neural networks. In Alice H. Oh, Alekh Agarwal, Danielle Belgrave, and Kyunghyun Cho, editors, Advances in Neural Information Processing Systems, 2022. 1"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.211,
+            0.827,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[16] Jiaqi Han, Wenbing Huang, Tingyang Xu, and Yu Rong. Equivariant graph hierarchy-based neural networks. Advances in Neural Information Processing Systems, 35:9176–9187, 2022. 1, 22"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.174,
+            0.256,
+            0.828,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[17] William Harvey, Saeid Naderiparizi, Vaden Masrani, Christian Weilbach, and Frank Wood. Flexible diffusion modeling of long videos. Advances in Neural Information Processing Systems, 35:27953–27965, 2022. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.302,
+            0.826,
+            0.331
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[18] Jonathan Ho, Ajay Jain, and Pieter Abbeel. Denoising diffusion probabilistic models. Advances in neural information processing systems, 33:6840–6851, 2020. 2, 3, 5, 7, 9, 18, 21"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.174,
+            0.334,
+            0.826,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[19] Jonathan Ho, Tim Salimans, Alexey A. Gritsenko, William Chan, Mohammad Norouzi, and David J. Fleet. Video diffusion models. In Alice H. Oh, Alekh Agarwal, Danielle Belgrave, and Kyunghyun Cho, editors, Advances in Neural Information Processing Systems, 2022. 2, 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.174,
+            0.379,
+            0.827,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[20] Scott A Hollingsworth and Ron O Dror. Molecular dynamics simulation for all. Neuron, 99(6):1129–1143, 2018. 1"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.174,
+            0.411,
+            0.826,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[21] Emiel Hoogeboom, Vıctor Garcia Satorras, Clément Vignac, and Max Welling. Equivariant diffusion for molecule generation in 3d. In International conference on machine learning, pages 8867–8887. PMLR, 2022. 1, 2, 3, 6, 20"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.174,
+            0.456,
+            0.828,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[22] Wenbing Huang, Jiaqi Han, Yu Rong, Tingyang Xu, Fuchun Sun, and Junzhou Huang. Equivariant graph mechanics networks with constraints. In International Conference on Learning Representations, 2022. 1"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.174,
+            0.501,
+            0.828,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[23] John B Ingraham, Max Baranov, Zak Costello, Karl W Barber, Wujie Wang, Ahmed Ismail, Vincent Frappier, Dana M Lord, Christopher Ng-Thow-Hing, Erik R Van Vlack, et al. Illuminating protein space with a programmable generative model. Nature, pages 1–9, 2023. 1"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.174,
+            0.547,
+            0.828,
+            0.576
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[24] Bowen Jing, Ezra Erives, Peter Pao-Huang, Gabriele Corso, Bonnie Berger, and Tommi Jaakkola. Eigenfold: Generative protein structure prediction with diffusion models, 2023. 2"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.174,
+            0.579,
+            0.826,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[25] Patrick Kidger, James Foster, Xuechen Li, and Terry J Lyons. Neural sdes as infinite-dimensional gans. In International conference on machine learning, pages 5453–5463. PMLR, 2021. 8"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.174,
+            0.611,
+            0.826,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[26] Thomas Kipf, Ethan Fetaya, Kuan-Chieh Wang, Max Welling, and Richard Zemel. Neural relational inference for interacting systems. arXiv preprint arXiv:1802.04687, 2018. 1, 2, 7"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.174,
+            0.643,
+            0.827,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[27] Jonas Köhler, Leon Klein, and Frank Noé. Equivariant flows: sampling configurations for multi-body systems with symmetric energies. arXiv preprint arXiv:1910.00753, 2019. 2, 7, 22"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.174,
+            0.675,
+            0.826,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[28] Alon Lerner, Yiorgos Chrysanthou, and Dani Lischinski. Crowds by example. In Computer graphics forum. Wiley Online Library, 2007. 8"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.175,
+            0.706,
+            0.827,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[29] Cheng Lu, Yuhao Zhou, Fan Bao, Jianfei Chen, Chongxuan Li, and Jun Zhu. Dpm-solver: A fast ode solver for diffusion probabilistic model sampling in around 10 steps. Advances in Neural Information Processing Systems, 35:5775–5787, 2022. 24"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.174,
+            0.751,
+            0.828,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[30] Shitong Luo, Yufeng Su, Xingang Peng, Sheng Wang, Jian Peng, and Jianzhu Ma. Antigenspecific antibody design and optimization with diffusion-based generative models for protein structures. In Alice H. Oh, Alekh Agarwal, Danielle Belgrave, and Kyunghyun Cho, editors, Advances in Neural Information Processing Systems, 2022. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.174,
+            0.811,
+            0.827,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[31] Shitong Luo, Yufeng Su, Xingang Peng, Sheng Wang, Jian Peng, and Jianzhu Ma. Antigenspecific antibody design and optimization with diffusion-based generative models for protein structures. Advances in Neural Information Processing Systems, 35:9754–9767, 2022. 9"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 18,
+          "bbox": [
+            0.174,
+            0.856,
+            0.827,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[32] Karttikeya Mangalam, Harshayu Girase, Shreyas Agarwal, Kuan-Hui Lee, Ehsan Adeli, Jitendra Malik, and Adrien Gaidon. It is not the journey but the destination: Endpoint conditioned trajectory prediction. In Computer Vision–ECCV 2020: 16th European Conference, Glasgow, UK, August 23–28, 2020, Proceedings, Part II 16, pages 759–776. Springer, 2020. 7, 8"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 19,
+          "bbox": [
+            0.491,
+            0.936,
+            0.509,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "ref_text",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.092,
+            0.826,
+            0.135
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[33] Chenlin Meng, Yutong He, Yang Song, Jiaming Song, Jiajun Wu, Jun-Yan Zhu, and Stefano Ermon. SDEdit: Guided image synthesis and editing with stochastic differential equations. In International Conference on Learning Representations, 2022. 9"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 1,
+          "bbox": [
+            0.174,
+            0.14,
+            0.828,
+            0.169
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[34] Hao Ni, Lukasz Szpruch, Magnus Wiese, Shujian Liao, and Baoren Xiao. Conditional sigwasserstein gans for time series generation. arXiv preprint arXiv:2006.05421, 2020. 8"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.173,
+            0.828,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[35] Stefano Pellegrini, Andreas Ess, Konrad Schindler, and Luc Van Gool. You’ll never walk alone: Modeling social behavior for multi-target tracking. In 2009 IEEE 12th international conference on computer vision, pages 261–268. IEEE, 2009. 8"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.174,
+            0.22,
+            0.828,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[36] Calyampudi Radhakrishna Rao. Linear statistical inference and its applications, volume 2. Wiley New York, 1973. 5"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.254,
+            0.828,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[37] Kashif Rasul, Calvin Seward, Ingmar Schuster, and Roland Vollgraf. Autoregressive denoising diffusion models for multivariate probabilistic time series forecasting. In International Conference on Machine Learning, pages 8857–8868. PMLR, 2021. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.174,
+            0.301,
+            0.826,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[38] Salva Rühling Cachay, Bo Zhao, Hailey Joren, and Rose Yu. DYffusion: a dynamics-informed diffusion model for spatiotemporal forecasting. In Advances in Neural Information Processing Systems (NeurIPS), 2023. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.174,
+            0.349,
+            0.826,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[39] Amir Sadeghian, Vineet Kosaraju, Ali Sadeghian, Noriaki Hirose, Hamid Rezatofighi, and Silvio Savarese. Sophie: An attentive gan for predicting paths compliant to social and physical constraints. In Proceedings of the IEEE/CVF conference on computer vision and pattern recognition, pages 1349–1358, 2019. 7, 8"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.174,
+            0.41,
+            0.828,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[40] Tim Salzmann, Boris Ivanovic, Punarjay Chakravarty, and Marco Pavone. Trajectron++: Dynamically-feasible trajectory forecasting with heterogeneous data. In Computer Vision– ECCV 2020: 16th European Conference, Glasgow, UK, August 23–28, 2020, Proceedings, Part XVIII 16, pages 683–700. Springer, 2020. 7, 8, 25"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.174,
+            0.471,
+            0.826,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[41] Alvaro Sanchez-Gonzalez, Jonathan Godwin, Tobias Pfaff, Rex Ying, Jure Leskovec, and Peter Battaglia. Learning to simulate complex physics with graph networks. In International Conference on Machine Learning, pages 8459–8468. PMLR, 2020. 2"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.174,
+            0.518,
+            0.827,
+            0.574
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[42] Victor Garcia Satorras, Emiel Hoogeboom, Fabian Bernd Fuchs, Ingmar Posner, and Max Welling. E(n) equivariant normalizing flows. In A. Beygelzimer, Y. Dauphin, P. Liang, and J. Wortman Vaughan, editors, Advances in Neural Information Processing Systems, 2021. 1, 2, 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.174,
+            0.58,
+            0.826,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[43] Victor Garcia Satorras, Emiel Hoogeboom, and Max Welling. E(n) equivariant graph neural networks. arXiv preprint arXiv:2102.09844, 2021. 1, 2, 4, 5, 7, 8, 9, 20, 22"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.174,
+            0.613,
+            0.826,
+            0.656
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[44] Kristof Schütt, Oliver Unke, and Michael Gastegger. Equivariant message passing for the prediction of tensorial properties and molecular spectra. In International Conference on Machine Learning, pages 9377–9388. PMLR, 2021. 8"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.174,
+            0.66,
+            0.827,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[45] Kristof T Schütt, Huziel E Sauceda, P-J Kindermans, Alexandre Tkatchenko, and K-R Müller. Schnet–a deep learning architecture for molecules and materials. The Journal of Chemical Physics, 148(24):241722, 2018. 1"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.174,
+            0.708,
+            0.819,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[46] Jean-Pierre Serre et al. Linear representations of finite groups, volume 42. Springer, 1977. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.174,
+            0.728,
+            0.828,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[47] Peter Shaw, Jakob Uszkoreit, and Ashish Vaswani. Self-attention with relative position representations. In Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 2 (Short Papers), pages 464–468, 2018. 4"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.174,
+            0.789,
+            0.827,
+            0.831
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[48] Chence Shi, Shitong Luo, Minkai Xu, and Jian Tang. Learning gradient fields for molecular conformation generation. In International conference on machine learning, pages 9558–9568. PMLR, 2021. 8"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.174,
+            0.836,
+            0.828,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[49] Jascha Sohl-Dickstein, Eric Weiss, Niru Maheswaranathan, and Surya Ganguli. Deep unsupervised learning using nonequilibrium thermodynamics. In International conference on machine learning, pages 2256–2265. PMLR, 2015. 2, 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.174,
+            0.884,
+            0.826,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[50] Jiaming Song, Chenlin Meng, and Stefano Ermon. Denoising diffusion implicit models. arXiv preprint arXiv:2010.02502, 2020. 24"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 18,
+          "bbox": [
+            0.491,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "ref_text",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.092,
+            0.826,
+            0.121
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[51] Yang Song, Prafulla Dhariwal, Mark Chen, and Ilya Sutskever. Consistency models. arXiv preprint arXiv:2303.01469, 2023. 24"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 1,
+          "bbox": [
+            0.174,
+            0.124,
+            0.826,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[52] Yang Song and Stefano Ermon. Generative modeling by estimating gradients of the data distribution. Advances in neural information processing systems, 32, 2019. 2, 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.156,
+            0.828,
+            0.185
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[53] Yang Song and Stefano Ermon. Improved techniques for training score-based generative models. Advances in neural information processing systems, 33:12438–12448, 2020. 2, 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.174,
+            0.188,
+            0.826,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[54] Yusuke Tashiro, Jiaming Song, Yang Song, and Stefano Ermon. Csdi: Conditional score-based diffusion models for probabilistic time series imputation. Advances in Neural Information Processing Systems, 34:24804–24816, 2021. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.234,
+            0.828,
+            0.275
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[55] Guy Tevet, Sigal Raab, Brian Gordon, Yoni Shafir, Daniel Cohen-or, and Amit Haim Bermano. Human motion diffusion model. In The Eleventh International Conference on Learning Representations, 2023. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 5,
+          "bbox": [
+            0.174,
+            0.28,
+            0.827,
+            0.322
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[56] Nathaniel Thomas, Tess Smidt, Steven Kearnes, Lusann Yang, Li Li, Kai Kohlhoff, and Patrick Riley. Tensor field networks: Rotation-and translation-equivariant neural networks for 3d point clouds. arXiv preprint arXiv:1802.08219, 2018. 1, 2, 7, 22"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 6,
+          "bbox": [
+            0.174,
+            0.325,
+            0.826,
+            0.368
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[57] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you need. Advances in neural information processing systems, 30, 2017. 4"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 7,
+          "bbox": [
+            0.174,
+            0.371,
+            0.827,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[58] Vikram Voleti, Alexia Jolicoeur-Martineau, and Christopher Pal. MCVD - masked conditional video diffusion for prediction, generation, and interpolation. In Alice H. Oh, Alekh Agarwal, Danielle Belgrave, and Kyunghyun Cho, editors, Advances in Neural Information Processing Systems, 2022. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 8,
+          "bbox": [
+            0.174,
+            0.43,
+            0.827,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[59] Joseph L Watson, David Juergens, Nathaniel R Bennett, Brian L Trippe, Jason Yim, Helen E Eisenach, Woody Ahern, Andrew J Borst, Robert J Ragotte, Lukas F Milles, et al. De novo design of protein structure and function with rfdiffusion. Nature, 620(7976):1089–1100, 2023. 1, 2"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 9,
+          "bbox": [
+            0.174,
+            0.49,
+            0.828,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[60] Fang Wu and Stan Z Li. Diffmd: a geometric diffusion model for molecular dynamics simulations. In Proceedings of the AAAI Conference on Artificial Intelligence, 2023. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 10,
+          "bbox": [
+            0.174,
+            0.522,
+            0.828,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[61] Liming Wu, Zhichao Hou, Jirui Yuan, Yu Rong, and Wenbing Huang. Equivariant spatiotemporal attentive graph networks to simulate physical dynamics. Advances in Neural Information Processing Systems, 36, 2024. 4"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 11,
+          "bbox": [
+            0.174,
+            0.568,
+            0.826,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[62] Chenxin Xu, Robby T Tan, Yuhong Tan, Siheng Chen, Yu Guang Wang, Xinchao Wang, and Yanfeng Wang. Eqmotion: Equivariant multi-agent motion prediction with invariant interaction reasoning. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 1410–1420, 2023. 2, 7, 8, 22"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 12,
+          "bbox": [
+            0.174,
+            0.628,
+            0.828,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[63] Minkai Xu, Jiaqi Han, Aaron Lou, Jean Kossaifi, Arvind Ramanathan, Kamyar Azizzadenesheli, Jure Leskovec, Stefano Ermon, and Anima Anandkumar. Equivariant graph neural operator for modeling 3d dynamics. In Forty-first International Conference on Machine Learning, 2024. 2"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 13,
+          "bbox": [
+            0.174,
+            0.673,
+            0.828,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[64] Minkai Xu, Alexander Powers, Ron Dror, Stefano Ermon, and Jure Leskovec. Geometric latent diffusion models for 3d molecule generation. In International Conference on Machine Learning. PMLR, 2023. 1, 2, 3, 24, 25, 26"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 14,
+          "bbox": [
+            0.174,
+            0.719,
+            0.827,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[65] Minkai Xu, Wujie Wang, Shitong Luo, Chence Shi, Yoshua Bengio, Rafael Gomez-Bombarelli, and Jian Tang. An end-to-end framework for molecular conformation generation via bilevel programming. In International Conference on Machine Learning, pages 11537–11547. PMLR, 2021. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 15,
+          "bbox": [
+            0.174,
+            0.778,
+            0.826,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[66] Minkai Xu, Lantao Yu, Yang Song, Chence Shi, Stefano Ermon, and Jian Tang. Geodiff: A geometric diffusion model for molecular conformation generation. In International Conference on Learning Representations, 2022. 1, 2, 25, 26"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 16,
+          "bbox": [
+            0.175,
+            0.825,
+            0.827,
+            0.866
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[67] Pei Xu, Jean-Bernard Hayet, and Ioannis Karamouzas. Socialvae: Human trajectory prediction using timewise latents. In European Conference on Computer Vision, pages 511–528. Springer, 2022. 7, 8, 9, 22"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 17,
+          "bbox": [
+            0.174,
+            0.87,
+            0.828,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[68] Yu Yao, Ella Atkins, Matthew Johnson-Roberson, Ram Vasudevan, and Xiaoxiao Du. Bitrap: Bi-directional pedestrian trajectory prediction with multi-modal goal estimation. IEEE Robotics and Automation Letters, 6(2):1463–1470, 2021. 7, 8"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 18,
+          "bbox": [
+            0.491,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "ref_text",
+          "index": 0,
+          "bbox": [
+            0.175,
+            0.093,
+            0.825,
+            0.16
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[69] Jason Yim, Brian L. Trippe, Valentin De Bortoli, Emile Mathieu, Arnaud Doucet, Regina Barzilay, and Tommi Jaakkola. SE(3) diffusion model with application to protein backbone generation. In Proceedings of the 40th International Conference on Machine Learning, volume 202 of Proceedings of Machine Learning Research, pages 40001–40039. PMLR, 23–29 Jul 2023. 2"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 1,
+          "bbox": [
+            0.175,
+            0.166,
+            0.825,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[70] Bing Yu, Haoteng Yin, and Zhanxing Zhu. Spatio-temporal graph convolutional networks: A deep learning framework for traffic forecasting. In Proceedings of the 27th International Joint Conference on Artificial Intelligence (IJCAI), 2018. 4"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 2,
+          "bbox": [
+            0.175,
+            0.212,
+            0.825,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[71] Ye Yuan, Jiaming Song, Umar Iqbal, Arash Vahdat, and Jan Kautz. Physdiff: Physics-guided human motion diffusion model. In Proceedings of the IEEE/CVF International Conference on Computer Vision, pages 16010–16021, 2023. 3"
+            }
+          ]
+        },
+        {
+          "type": "ref_text",
+          "index": 3,
+          "bbox": [
+            0.175,
+            0.259,
+            0.826,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[72] Linqi Zhou, Michael Poli, Winnie Xu, Stefano Massaroli, and Stefano Ermon. Deep latent state space models for time-series generation. In International Conference on Machine Learning, pages 42625–42643. PMLR, 2023. 8"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 4,
+          "bbox": [
+            0.491,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.171,
+            0.117,
+            0.318,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Appendix"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.173,
+            0.171,
+            0.356,
+            0.19
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table of Contents"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "index",
+          "index": 2,
+          "bbox": [
+            0.205,
+            0.194,
+            0.801,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A Proofs 15",
+                  "styles": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": "  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A.1 Unconditional Case 15  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A.2 Conditional Case 17  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A.3 Optimizable Equivariant Prior 19  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "A.4 Proof of Theorem 4.1 20  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "B More Details on Experiments 21",
+                  "styles": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": "  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "B.1 Compute Resources 21  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "B.2 Hyper-parameters 21  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "B.3 Baselines 22  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "B.4 Model 22  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "B.5 Evaluation Metrics in the Unconditional Case 22  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "C More Experiments and Discussions 23",
+                  "styles": [
+                    "bold"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": "  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "C.1 Model Composition for Longer Trajectory 23  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "C.2 Number of Diffusion Steps 24  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "C.3 Sampling Time 24  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "C.4 Standard Deviations 24  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "C.5 More Discussions with Existing Works 25  "
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "D More Visualizations 25",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.172,
+            0.55,
+            0.267,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A Proofs"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.172,
+            0.581,
+            0.355,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.1 Unconditional Case"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.171,
+            0.606,
+            0.826,
+            0.652
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We note that, naïvely, a distribution "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p(\\mathbf{x}^{[T]})"
+            },
+            {
+              "type": "text",
+              "content": " can not be translation invariant. In particular, this would imply that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p(\\mathbf{x}^{[T]}) = p(\\mathbf{x}^{[T]} + \\mathbf{r})"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{r}\\in\\mathbb{R}^{D}"
+            },
+            {
+              "type": "text",
+              "content": " , but this would imply that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p(\\mathbf{x}^{[T]}) = 0"
+            },
+            {
+              "type": "text",
+              "content": " uniformly, a contradiction."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.171,
+            0.657,
+            0.826,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Instead, we derive an equivalent invariance condition by restricting "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{SE}(D)"
+            },
+            {
+              "type": "text",
+              "content": " to its maximally compact subgroup. In particular, we note that it is possible to define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{SO}(D)"
+            },
+            {
+              "type": "text",
+              "content": " -invariant distributions (as this group is compact), and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{SE}(\\overline{\\mathbb{T}})/\\mathrm{SO}(\\overline{\\mathbb{D}})\\cong\\mathbb{T}"
+            },
+            {
+              "type": "text",
+              "content": " , the translation group. The natural way to quotient out our base space "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{R}^{T\\times N\\times D}/\\mathbb{T}\\cong\\mathbb{R}^{(T\\times N-1)\\times D}"
+            },
+            {
+              "type": "text",
+              "content": " is to zero-center our data (along each dimension)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.171,
+            0.721,
+            0.826,
+            0.764
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "However, for practical purposes, we will refer to our construction as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\operatorname{SE}(D)"
+            },
+            {
+              "type": "text",
+              "content": " -invariant. In particular, since all inputs "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{x}\\in\\mathbb{R}^{\\boldsymbol{T}\\times\\boldsymbol{N}\\times\\boldsymbol{D}}"
+            },
+            {
+              "type": "text",
+              "content": " are first zero-centered to be projected to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbb{R}^{T\\times N\\times D}/\\mathbb{T}"
+            },
+            {
+              "type": "text",
+              "content": " , the “lifted\" unnormalized measure is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{SE}(D)"
+            },
+            {
+              "type": "text",
+              "content": " invariant."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.77,
+            0.826,
+            0.82
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We will define P as our zero-centering operation "
+            },
+            {
+              "type": "equation_inline",
+              "content": "P(\\mathbf{x}^{[T]}) = \\mathbf{x}^{[T]} - \\frac{1}{T}\\sum_{t=0}^{T-1}\\mathrm{CoM}(\\mathbf{x}^{(t)})"
+            },
+            {
+              "type": "text",
+              "content": " , with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{CoM}(\\mathbf{x}^{(t)}) = \\frac{1}{N}\\sum_{i = 1}^{N}\\mathbf{x}_{i}^{(t)}"
+            },
+            {
+              "type": "text",
+              "content": " and our restricted "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(T\\times N - 1)\\times D"
+            },
+            {
+              "type": "text",
+              "content": " Gaussian as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{\\mathcal{N}} (\\mathbf{y}|\\mathbf{x},\\boldsymbol {\\Sigma})"
+            },
+            {
+              "type": "text",
+              "content": " , which can be represented in the ambient space as a degenerated Gaussian variable"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.222,
+            0.828,
+            0.825,
+            0.861
+          ],
+          "image_path": "images/page_14_equation_9.jpg",
+          "content": "\\tilde {\\mathcal {N}} (\\mathbf {y} | \\mathbf {x}, \\boldsymbol {\\Sigma}) = \\frac {1}{(2 \\pi) ^ {2 / ((T \\times N - 1) \\times D)} \\det ^ {*} (\\boldsymbol {\\Sigma_ {P}}) ^ {1 / 2}} \\exp \\left(- \\frac {1}{2} (\\mathbf {y} - \\mathbf {x}) ^ {\\top} \\boldsymbol {\\Sigma_ {P} ^ {+}} (\\mathbf {y} - \\mathbf {x})\\right)\\tag{13}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.171,
+            0.869,
+            0.826,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_{\\mathbf{P}} = \\mathbf{P}\\Sigma \\mathbf{P}^{\\top}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_{\\mathbf{P}}^{+}"
+            },
+            {
+              "type": "text",
+              "content": " is the pseudo-inverse (and det* is the determinant restricted to the subspace). Note that P is symmetric and idempotent. Then specifically when "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma = \\mathbf{I}"
+            },
+            {
+              "type": "text",
+              "content": " , we have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_{\\mathrm{P}} = \\mathrm{PP}^{\\top}"
+            },
+            {
+              "type": "text",
+              "content": " , then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Sigma_{\\mathrm{P}}^{+} = \\mathrm{P}"
+            },
+            {
+              "type": "text",
+              "content": " as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(\\mathbf{PP}^{\\top})\\mathbf{P}(\\mathbf{PP}^{\\top})=\\mathbf{P}"
+            },
+            {
+              "type": "text",
+              "content": " , since "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{PP} = \\mathrm{P}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{P} = \\mathbf{P}^{\\top}"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.491,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.171,
+            0.092,
+            0.825,
+            0.126
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Base distribution.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " We require the base distribution to be SO(3) -invariant. In practice, we let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\mathcal{T}}(\\bar{\\mathbf{x}}_{\\mathcal{T}}^{[T]}) = \\tilde{\\mathcal{N}} (\\mathbf{0},\\mathbf{I})"
+            },
+            {
+              "type": "text",
+              "content": " to be the Gaussian distribution in the translation-invariant subspace"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.171,
+            0.13,
+            0.827,
+            0.183
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Transition kernel.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " For the transition kernel, we specify it as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\theta}(\\tilde{\\mathbf{x}}_{\\tau -1}^{[T]}\\mid \\tilde{\\mathbf{x}}_{\\tau}^{[T]}) = \\tilde{\\mathcal{N}} (\\tilde{\\boldsymbol{\\mu}}_{\\theta}(\\tilde{\\mathbf{x}}_{\\tau}^{[T]},\\tau),\\sigma_{\\tau}^{2}\\mathbf{I})"
+            },
+            {
+              "type": "text",
+              "content": " In order to ensure "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\theta}(\\mathbf{R}\\tilde{\\mathbf{x}}_{\\tau -1}^{[T]}\\mid \\mathbf{R}\\tilde{\\mathbf{x}}_{\\tau}^{[T]}) = p_{\\theta}(\\tilde{\\mathbf{x}}_{\\tau -1}^{[T]}\\mid \\tilde{\\mathbf{x}}_{\\tau}^{[T]})"
+            },
+            {
+              "type": "text",
+              "content": " , it suffices to make "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{\\boldsymbol{\\mu}}_{\\theta}\\big(\\tilde{\\mathbf{x}}_{\\tau}^{[T]},\\tau \\big)"
+            },
+            {
+              "type": "text",
+              "content": " an SO(3) equivariant function. In this way,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 2,
+          "bbox": [
+            0.306,
+            0.189,
+            0.825,
+            0.21
+          ],
+          "image_path": "images/page_15_equation_2.jpg",
+          "content": "p _ {\\theta} (\\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} \\mid \\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}) = \\tilde {\\mathcal {N}} (\\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]}; \\tilde {\\boldsymbol {\\mu}} _ {\\theta} (\\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}), \\sigma_ {\\tau} ^ {2} \\mathbf {I}),\\tag{14}"
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.443,
+            0.212,
+            0.825,
+            0.233
+          ],
+          "image_path": "images/page_15_equation_3.jpg",
+          "content": "= \\tilde {\\mathcal {N}} (\\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} - \\tilde {\\boldsymbol {\\mu}} _ {\\theta} (\\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}); \\mathbf {0}, \\sigma_ {\\tau} ^ {2} \\mathbf {I}),\\tag{15}"
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.444,
+            0.235,
+            0.825,
+            0.255
+          ],
+          "image_path": "images/page_15_equation_4.jpg",
+          "content": "= \\tilde {\\mathcal {N}} (\\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} - \\mathbf {R} \\tilde {\\boldsymbol {\\mu}} _ {\\theta} (\\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}); \\mathbf {0}, \\sigma_ {\\tau} ^ {2} \\mathbf {I}),\\tag{16}"
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.444,
+            0.257,
+            0.824,
+            0.278
+          ],
+          "image_path": "images/page_15_equation_5.jpg",
+          "content": "= \\tilde {\\mathcal {N}} (\\mathbf {R} (\\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} - \\tilde {\\boldsymbol {\\mu}} _ {\\theta} (\\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]})); \\mathbf {0}, \\sigma_ {\\tau} ^ {2} \\mathbf {I}),\\tag{17}"
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.444,
+            0.28,
+            0.824,
+            0.301
+          ],
+          "image_path": "images/page_15_equation_6.jpg",
+          "content": "= \\tilde {\\mathcal {N}} (\\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} - \\tilde {\\boldsymbol {\\mu}} _ {\\theta} (\\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}); \\mathbf {0}, \\sigma_ {\\tau} ^ {2} \\mathbf {I}),\\tag{18}"
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.444,
+            0.302,
+            0.824,
+            0.323
+          ],
+          "image_path": "images/page_15_equation_7.jpg",
+          "content": "= \\tilde {\\mathcal {N}} (\\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]}; \\tilde {\\boldsymbol {\\mu}} _ {\\theta} (\\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}), \\sigma_ {\\tau} ^ {2} \\mathbf {I}),\\tag{19}"
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.444,
+            0.325,
+            0.825,
+            0.345
+          ],
+          "image_path": "images/page_15_equation_8.jpg",
+          "content": "= p _ {\\theta} (\\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} \\mid \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}),\\tag{20}"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.171,
+            0.352,
+            0.826,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "which permits the SO(3) -equivariance of the transition kernel. In our implementation, we further re-parameterize "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{\\boldsymbol{\\mu}}_{\\theta}\\big(\\tilde{\\mathbf{x}}_{\\tau}^{[T]},\\tau \\big)"
+            },
+            {
+              "type": "text",
+              "content": " as,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.319,
+            0.392,
+            0.825,
+            0.426
+          ],
+          "image_path": "images/page_15_equation_10.jpg",
+          "content": "\\tilde {\\boldsymbol {\\mu}} _ {\\theta} (\\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}, \\tau) = \\frac {1}{\\sqrt {\\alpha_ {\\tau}}} \\left(\\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]} - \\frac {\\beta_ {\\tau}}{\\sqrt {1 - \\bar {\\alpha} _ {\\tau}}} \\tilde {\\boldsymbol {\\epsilon}} _ {\\theta} (\\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}, \\tau)\\right),\\tag{21}"
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.171,
+            0.436,
+            0.825,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where we instead ensure "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{\\boldsymbol{\\epsilon}}_{\\theta}\\big(\\tilde{\\mathbf{X}}_{\\tau}^{[T]},\\tau \\big)"
+            },
+            {
+              "type": "text",
+              "content": " to be SO(3) -equivariant and its output should lie in the subspace "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\chi_{\\mathrm{P}}"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.171,
+            0.471,
+            0.826,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We now prove the following proposition, which states that if the base distribution is SO(3) -invariant and the transition kernel is SO(3) -equivariant, then the marginal at any diffusion time step is also SO(3)-invariant."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.171,
+            0.519,
+            0.825,
+            0.571
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proposition A.1.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " If the prior "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\mathcal{T}}(\\tilde{\\mathbf{x}}_{\\mathcal{T}}^{[T]})"
+            },
+            {
+              "type": "text",
+              "content": " is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "SO(3)"
+            },
+            {
+              "type": "text",
+              "content": " -invariant, the transition kernels "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\tau -1}(\\tilde{\\mathbf{X}}_{\\tau -1}^{[T]}\\mid"
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tilde{\\mathbf{x}}_{r}^{[T]}), \\forall \\tau \\in \\{1, \\cdots, \\mathcal{T}\\}"
+            },
+            {
+              "type": "text",
+              "content": " are "
+            },
+            {
+              "type": "equation_inline",
+              "content": "SO(3)"
+            },
+            {
+              "type": "text",
+              "content": " O(3 -equivariant, then the marginal "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\tau}(\\tilde{\\mathbf{x}}_{\\tau}^{[T]})"
+            },
+            {
+              "type": "text",
+              "content": " at any time step "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tau \\in"
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{0,\\cdots ,\\mathcal{T}\\}"
+            },
+            {
+              "type": "text",
+              "content": " is also "
+            },
+            {
+              "type": "equation_inline",
+              "content": "SO(3)"
+            },
+            {
+              "type": "text",
+              "content": " -invariant."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.172,
+            0.584,
+            0.435,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof. The proof is given by induction."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.171,
+            0.606,
+            0.826,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Induction base.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " When "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tau = \\mathcal{T}"
+            },
+            {
+              "type": "text",
+              "content": " , we have the marginal being the prior "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\mathcal{T}}(\\tilde{\\mathbf{x}}_{\\mathcal{T}}^{[T]})"
+            },
+            {
+              "type": "text",
+              "content": " , which is SO(3) invariant."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.171,
+            0.64,
+            0.824,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Induction step.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Suppose the marginal at diffusion time step τ is SO(3) -invariant, "
+            },
+            {
+              "type": "equation_inline",
+              "content": "i.e.,p_{\\tau}(\\tilde{\\mathbf{x}}_{\\tau}^{[T]}) ="
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\tau}(\\mathbf{R}\\tilde{\\mathbf{x}}_{\\tau}^{[T]})"
+            },
+            {
+              "type": "text",
+              "content": " , then we have the following derivation for the marginal at time step "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tau -1"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 17,
+          "bbox": [
+            0.265,
+            0.684,
+            0.825,
+            0.713
+          ],
+          "image_path": "images/page_15_equation_17.jpg",
+          "content": "p _ {\\tau - 1} (\\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]}) = \\int p _ {\\tau - 1} (\\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} \\mid \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}) p _ {\\tau} (\\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}) \\mathrm{d} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]},\\tag{22}"
+        },
+        {
+          "type": "equation",
+          "index": 18,
+          "bbox": [
+            0.365,
+            0.715,
+            0.824,
+            0.746
+          ],
+          "image_path": "images/page_15_equation_18.jpg",
+          "content": "= \\int p _ {\\tau - 1} (\\mathbf {R} \\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} \\mid \\mathbf {R R} ^ {- 1} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}) p _ {\\tau} (\\mathbf {R R} ^ {- 1} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}) \\mathrm{d} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]},\\tag{23}"
+        },
+        {
+          "type": "equation",
+          "index": 19,
+          "bbox": [
+            0.366,
+            0.749,
+            0.824,
+            0.779
+          ],
+          "image_path": "images/page_15_equation_19.jpg",
+          "content": "= \\int p _ {\\tau - 1} (\\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} \\mid \\mathbf {R} ^ {- 1} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}) p _ {\\tau} (\\mathbf {R} ^ {- 1} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]}) \\mathrm{d} \\tilde {\\mathbf {x}} _ {\\tau} ^ {[ T ]},\\tag{24}"
+        },
+        {
+          "type": "equation",
+          "index": 20,
+          "bbox": [
+            0.366,
+            0.782,
+            0.824,
+            0.811
+          ],
+          "image_path": "images/page_15_equation_20.jpg",
+          "content": "= \\int p _ {\\tau - 1} (\\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]} \\mid \\tilde {\\mathbf {y}} _ {\\tau} ^ {[ T ]}) p _ {\\tau} (\\tilde {\\mathbf {y}} _ {\\tau} ^ {[ T ]}) \\det (\\mathbf {R}) \\mathrm{d} \\tilde {\\mathbf {y}} _ {\\tau} ^ {[ T ]},\\tag{25}"
+        },
+        {
+          "type": "equation",
+          "index": 21,
+          "bbox": [
+            0.367,
+            0.814,
+            0.825,
+            0.835
+          ],
+          "image_path": "images/page_15_equation_21.jpg",
+          "content": "= p _ {\\tau - 1} (\\tilde {\\mathbf {x}} _ {\\tau - 1} ^ {[ T ]}).\\tag{26}"
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.171,
+            0.869,
+            0.825,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Notably, for the final step at "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tau = 0."
+            },
+            {
+              "type": "text",
+              "content": " , the marginal "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{0}(\\mathbf{R}\\tilde{\\mathbf{x}}_{0}^{[T]})"
+            },
+            {
+              "type": "text",
+              "content": " is also SO(3) -invariant, indicating the final sample from the entire geometric trajectory diffusion process resides in an SO(3)-invariant distribution, hence the physical symmetry being well preserved."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 23,
+          "bbox": [
+            0.491,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "code",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.089,
+            0.825,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "algorithm_body",
+              "index": 0,
+              "bbox": [
+                0.174,
+                0.089,
+                0.825,
+                0.209
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Algorithm 1 Training Procedure of GeoTDM-uncond\nrepeat\n    Sample "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tilde{\\boldsymbol{\\epsilon}}^{[T]} \\sim \\tilde{\\mathcal{N}}(\\mathbf{0}, \\mathbf{I})^{[T]}, \\tau \\in \\text{Unif}(\\{1, \\cdots, \\mathcal{T}\\}),"
+                },
+                {
+                  "type": "text",
+                  "content": "\n    "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tilde{\\mathbf{x}}^{[T]} \\sim \\tilde{\\mathcal{D}}_{\\text{data}}"
+                },
+                {
+                  "type": "text",
+                  "content": "\n    "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tilde{\\mathbf{x}}_{\\tau}^{[T]} \\leftarrow \\sqrt{\\bar{\\alpha}_{\\tau}} \\tilde{\\mathbf{x}}^{[T]} + \\sqrt{1 - \\bar{\\alpha}_{\\tau}} \\tilde{\\boldsymbol{\\epsilon}}^{[T]}"
+                },
+                {
+                  "type": "text",
+                  "content": "\n    Take gradient descent step on\n    "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\nabla_{\\boldsymbol{\\theta}} \\| \\tilde{\\boldsymbol{\\epsilon}}^{[T]} - \\tilde{\\boldsymbol{\\epsilon}}_{\\boldsymbol{\\theta}} (\\tilde{\\mathbf{x}}_{\\tau}^{[T]}, \\tau) \\|_{2}^{2}"
+                },
+                {
+                  "type": "text",
+                  "content": "\nuntil converged"
+                }
+              ]
+            }
+          ],
+          "sub_type": "algorithm"
+        },
+        {
+          "type": "code",
+          "index": 1,
+          "bbox": [
+            0.174,
+            0.241,
+            0.825,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "algorithm_body",
+              "index": 1,
+              "bbox": [
+                0.174,
+                0.241,
+                0.825,
+                0.357
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Algorithm 2 Sampling Procedure of GeoTDM-uncond\nSample "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tilde{\\mathbf{x}}_{\\tau}^{[T]} \\sim \\tilde{\\mathcal{N}}(\\mathbf{0}, \\mathbf{I})^{[T]}"
+                },
+                {
+                  "type": "text",
+                  "content": "\nfor "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tau \\leftarrow \\mathcal{T}, \\cdots, 1"
+                },
+                {
+                  "type": "text",
+                  "content": " do\n    Sample "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tilde{\\mathbf{z}}_{\\tau}^{[T]} \\sim \\tilde{\\mathcal{N}}(\\mathbf{0}, \\mathbf{I})^{[T]}"
+                },
+                {
+                  "type": "text",
+                  "content": " if "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tau > 1"
+                },
+                {
+                  "type": "text",
+                  "content": " else "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tilde{\\mathbf{z}}_{\\tau}^{[T]} = \\mathbf{0}"
+                },
+                {
+                  "type": "text",
+                  "content": "\n    "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tilde{\\mathbf{x}}_{\\tau-1}^{[T]} \\leftarrow \\frac{1}{\\sqrt{\\alpha_{\\tau}}} \\left( \\tilde{\\mathbf{x}}_{\\tau}^{[T]} - \\frac{1-\\alpha_{\\tau}}{\\sqrt{1-\\bar{\\alpha}_{\\tau}}} \\tilde{\\boldsymbol{\\epsilon}}_{\\boldsymbol{\\theta}}(\\tilde{\\mathbf{x}}_{\\tau}^{[T]}, \\tau) \\right) + \\sigma_{\\tau} \\tilde{\\mathbf{z}}_{\\tau}^{[T]}"
+                },
+                {
+                  "type": "text",
+                  "content": "\nend for\nreturn "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{x}_0^{[T]}"
+                }
+              ]
+            }
+          ],
+          "sub_type": "algorithm"
+        },
+        {
+          "type": "code",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.387,
+            0.825,
+            0.527
+          ],
+          "content": [
+            {
+              "type": "algorithm_body",
+              "index": 2,
+              "bbox": [
+                0.174,
+                0.387,
+                0.825,
+                0.527
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Algorithm 3 Training Procedure of GeoTDM-cond\nrepeat\n    "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{x}_r^{[T]} \\leftarrow \\text{EquiPrior}_{\\boldsymbol{\\eta},\\boldsymbol{\\gamma}}(\\mathbf{x}_c^{[T_c]})"
+                },
+                {
+                  "type": "text",
+                  "content": " {Eq. 9}\n    Sample "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\boldsymbol{\\epsilon}^{[T]} \\sim \\mathcal{N}(\\mathbf{0},\\mathbf{I}), \\tau \\in \\text{Unif}(\\{1,\\cdots,\\mathcal{T}\\}),"
+                },
+                {
+                  "type": "text",
+                  "content": "\n    "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "(\\mathbf{x}^{[T]}, \\mathbf{x}_c^{[T_c]}, ) \\sim p_{\\text{data}}"
+                },
+                {
+                  "type": "text",
+                  "content": "\n    "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{x}_{\\tau}^{[T]} \\leftarrow \\sqrt{\\bar{\\alpha}_{\\tau}}(\\mathbf{x}^{[T]} - \\mathbf{x}_r^{[T]}) + \\mathbf{x}_r^{[T]} + \\sqrt{1 - \\bar{\\alpha}_{\\tau}}\\boldsymbol{\\epsilon}^{[T]}"
+                },
+                {
+                  "type": "text",
+                  "content": "\n    Take gradient descent step on\n    "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\nabla_{\\boldsymbol{\\theta},\\boldsymbol{\\eta},\\boldsymbol{\\gamma}} \\| \\boldsymbol{\\epsilon}^{[T]} - \\boldsymbol{\\epsilon}_{\\boldsymbol{\\theta}}(\\mathbf{x}_{\\tau}^{[T]}, \\mathbf{x}_c^{[T_c]}, \\tau) \\|^2"
+                },
+                {
+                  "type": "text",
+                  "content": "\nuntil converged"
+                }
+              ]
+            }
+          ],
+          "sub_type": "algorithm"
+        },
+        {
+          "type": "code",
+          "index": 3,
+          "bbox": [
+            0.174,
+            0.559,
+            0.825,
+            0.692
+          ],
+          "content": [
+            {
+              "type": "algorithm_body",
+              "index": 3,
+              "bbox": [
+                0.174,
+                0.559,
+                0.825,
+                0.692
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Algorithm 4 Sampling Procedure of GeoTDM-cond\n"
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{x}_r^{[T]} \\leftarrow \\text{EquiPrior}_{\\boldsymbol{\\eta},\\boldsymbol{\\gamma}}(\\mathbf{x}_c^{[T_c]}) \\quad \\text{Eq. 9}"
+                },
+                {
+                  "type": "text",
+                  "content": "\nSample "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{x}_{\\mathcal{T}}^{[T]} \\sim \\mathcal{N}(\\mathbf{x}_r^{[T]}, \\mathbf{I}), \\mathbf{x}_c^{[T_c]} \\sim \\mathcal{D}_{\\text{data}}"
+                },
+                {
+                  "type": "text",
+                  "content": "\nfor "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tau \\leftarrow \\mathcal{T}, \\cdots, 1"
+                },
+                {
+                  "type": "text",
+                  "content": " do\n    Sample "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{z}_{\\tau}^{[T]} \\sim \\mathcal{N}(\\mathbf{0}, \\mathbf{I})^{[T]}"
+                },
+                {
+                  "type": "text",
+                  "content": " if "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tau > 1"
+                },
+                {
+                  "type": "text",
+                  "content": " else "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{z}_{\\tau}^{[T]} = \\mathbf{0}"
+                },
+                {
+                  "type": "text",
+                  "content": "\n    "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{x}_{\\tau-1}^{[T]} \\leftarrow \\frac{1}{\\sqrt{\\alpha_{\\tau}}} \\left( \\mathbf{x}_{\\tau}^{[T]} - \\mathbf{x}_r^{[T]} - \\frac{1-\\alpha_{\\tau}}{\\sqrt{1-\\bar{\\alpha}_{\\tau}}} \\boldsymbol{\\epsilon}_{\\boldsymbol{\\theta}}(\\mathbf{x}_{\\tau}^{[T]}, \\mathbf{x}_c^{[T_c]}, \\tau) \\right) + \\mathbf{x}_r^{[T]} + \\sigma_{\\tau} \\mathbf{z}_{\\tau}^{[T]}"
+                },
+                {
+                  "type": "text",
+                  "content": "\nend for\nreturn "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{x}_0^{[T]}"
+                }
+              ]
+            }
+          ],
+          "sub_type": "algorithm"
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.172,
+            0.735,
+            0.339,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.2 Conditional Case"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.171,
+            0.768,
+            0.825,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the conditional case, we target on modeling the conditional distribution "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p(\\mathbf{x}^{[T]} \\mid \\mathbf{x}_{c}^{[T_{c}]})"
+            },
+            {
+              "type": "text",
+              "content": " . The desired constraint is the following equivariance condition: "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p(\\mathbf{x}^{[T]} \\mid \\mathbf{x}_{c}^{[T_{c}]}) = p(g \\cdot \\mathbf{x}^{[T]} \\mid g \\cdot \\mathbf{x}_{c}^{[T_{c}]})"
+            },
+            {
+              "type": "text",
+              "content": " for all "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g\\in \\mathrm{SE}(3)"
+            },
+            {
+              "type": "text",
+              "content": " ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.171,
+            0.82,
+            0.826,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Construction of the equivariant prior.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The prior is constructed through Eq. 9. Here we formally show that this guarantees SE(3)-equivariance of the prior. For convenience we repeat Eq. 9 below."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.338,
+            0.874,
+            0.825,
+            0.91
+          ],
+          "image_path": "images/page_16_equation_7.jpg",
+          "content": "\\mathbf {x} _ {r} ^ {(t)} = \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} \\hat {\\mathbf {x}} _ {c} ^ {(s)}, \\quad \\text {s.t.} \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} = \\mathbf {1},\\tag{27}"
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.491,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.093,
+            0.274,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Then, we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 1,
+          "bbox": [
+            0.349,
+            0.119,
+            0.825,
+            0.155
+          ],
+          "image_path": "images/page_17_equation_1.jpg",
+          "content": "\\mathbf {x} _ {r} ^ {\\prime (t)} = \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {\\prime (t, s)} \\hat {\\mathbf {x}} _ {c} ^ {\\prime (s)},\\tag{28}"
+        },
+        {
+          "type": "equation",
+          "index": 2,
+          "bbox": [
+            0.384,
+            0.157,
+            0.825,
+            0.192
+          ],
+          "image_path": "images/page_17_equation_2.jpg",
+          "content": "= \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} (\\mathbf {R} \\hat {\\mathbf {x}} _ {c} ^ {(s)} + \\mathbf {r}),\\tag{29}"
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.384,
+            0.194,
+            0.825,
+            0.23
+          ],
+          "image_path": "images/page_17_equation_3.jpg",
+          "content": "= \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} (\\mathbf {R} \\hat {\\mathbf {x}} _ {c} ^ {(s)}) + \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} \\mathbf {r},\\tag{30}"
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.384,
+            0.231,
+            0.825,
+            0.266
+          ],
+          "image_path": "images/page_17_equation_4.jpg",
+          "content": "= \\mathbf {R} \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} \\hat {\\mathbf {x}} _ {c} ^ {(s)} + \\mathbf {r},\\tag{31}"
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.384,
+            0.269,
+            0.825,
+            0.287
+          ],
+          "image_path": "images/page_17_equation_5.jpg",
+          "content": "= \\mathbf {R} \\mathbf {x} _ {r} ^ {(t)} + \\mathbf {r},\\tag{32}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.171,
+            0.301,
+            0.571,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "∀ rotation matrix R and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{r}\\in\\mathbb{R}^{3}"
+            },
+            {
+              "type": "text",
+              "content": " , which completes the proof."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.172,
+            0.322,
+            0.665,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Base distribution.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " We propose to leverage the following base distribution."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.376,
+            0.368,
+            0.825,
+            0.389
+          ],
+          "image_path": "images/page_17_equation_8.jpg",
+          "content": "p _ {\\mathcal {T}} (\\mathbf {x} _ {\\mathcal {T}} ^ {[ T ]} \\mid \\mathbf {x} _ {c} ^ {[ T _ {c} ]}) = \\mathcal {N} (\\mathbf {x} _ {\\mathcal {T}} ^ {[ T ]}; \\mathbf {x} _ {r} ^ {[ T ]}, \\mathbf {I}),\\tag{33}"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.171,
+            0.402,
+            0.825,
+            0.435
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{x}_r^{[T]} = \\mathrm{EquiPrior}(\\mathbf{x}_c^{[T_c]})"
+            },
+            {
+              "type": "text",
+              "content": " is SE(3) -equivariant with respect to the condition "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}_c^{[T_c]}"
+            },
+            {
+              "type": "text",
+              "content": " . With such choice, the base distribution above is SE(3)-equivariant, since"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 10,
+          "bbox": [
+            0.295,
+            0.447,
+            0.825,
+            0.469
+          ],
+          "image_path": "images/page_17_equation_10.jpg",
+          "content": "p _ {\\mathcal {T}} (\\mathbf {R} \\mathbf {x} _ {\\mathcal {T}} ^ {[ T ]} + \\mathbf {r} \\mid \\mathbf {R} \\mathbf {x} _ {c} ^ {[ T ]} + \\mathbf {r}) = \\mathcal {N} (\\mathbf {R} \\mathbf {x} _ {\\mathcal {T}} ^ {[ T ]} + \\mathbf {r}; \\mathbf {R} \\mathbf {x} _ {r} ^ {[ T ]} + \\mathbf {r}, \\mathbf {I}),\\tag{34}"
+        },
+        {
+          "type": "equation",
+          "index": 11,
+          "bbox": [
+            0.486,
+            0.47,
+            0.825,
+            0.491
+          ],
+          "image_path": "images/page_17_equation_11.jpg",
+          "content": "= \\mathcal {N} (\\mathbf {R x} _ {\\mathcal {T}} ^ {[ T ]}; \\mathbf {R x} _ {r} ^ {[ T ]}, \\mathbf {I}),\\tag{35}"
+        },
+        {
+          "type": "equation",
+          "index": 12,
+          "bbox": [
+            0.486,
+            0.493,
+            0.825,
+            0.513
+          ],
+          "image_path": "images/page_17_equation_12.jpg",
+          "content": "= \\mathcal {N} (\\mathbf {x} _ {\\mathcal {T}} ^ {[ T ]}; \\mathbf {x} _ {r} ^ {[ T _ {c} ]}, \\mathbf {I}),\\tag{36}"
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.171,
+            0.526,
+            0.825,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where the last equation is due to det "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(\\mathbf{R}^{\\top}\\mathbf{R}) = \\mathbf{I},\\| \\mathbf{x}_{\\mathcal{T}}^{[T]} - \\mathbf{x}_{r}^{[T]}\\|^{2} = \\| \\mathbf{Rx}_{\\mathcal{T}}^{[T]} - \\mathbf{Rx}_{r}^{[T]}\\|^{2}"
+            },
+            {
+              "type": "text",
+              "content": " , which also gives the proof for Theorem 4.4 by a mild substitution of the notations."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.172,
+            0.565,
+            0.518,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Transition kernel.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The transition kernel is given by"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 15,
+          "bbox": [
+            0.302,
+            0.592,
+            0.825,
+            0.613
+          ],
+          "image_path": "images/page_17_equation_15.jpg",
+          "content": "p _ {\\theta} (\\mathbf {x} _ {\\tau - 1} ^ {[ T ]} \\mid \\mathbf {x} _ {\\tau} ^ {[ T ]}, \\mathbf {x} _ {c} ^ {[ T _ {c} ]}) = \\mathcal {N} (\\mathbf {x} _ {\\tau - 1} ^ {[ T ]}; \\boldsymbol {\\mu} _ {\\theta} (\\mathbf {x} _ {\\tau} ^ {[ T ]}, \\mathbf {x} _ {c} ^ {[ T _ {c} ]}, \\tau), \\sigma_ {\\tau} ^ {2} \\mathbf {I}),\\tag{37}"
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.171,
+            0.626,
+            0.825,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\pmb{\\mu}_{\\theta}\\big(\\mathbf{X}_{\\tau}^{[T]},\\mathbf{X}_{\\dot{c}}^{[T_{c}]},\\tau \\big)"
+            },
+            {
+              "type": "text",
+              "content": " parameterized to be SE(3) -equivariant with respect to its input "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{x}_{\\tau}^{[T]},\\mathbf{x}_{c}^{[T_{c} ]}"
+            },
+            {
+              "type": "text",
+              "content": " In practice, we re-parameterize it as,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 17,
+          "bbox": [
+            0.234,
+            0.672,
+            0.825,
+            0.706
+          ],
+          "image_path": "images/page_17_equation_17.jpg",
+          "content": "\\boldsymbol {\\mu} _ {\\theta} (\\mathbf {x} _ {\\tau} ^ {[ T ]}, \\mathbf {x} _ {c} ^ {[ T _ {c} ]}, \\tau) = \\mathbf {x} _ {r} ^ {[ T ]} + \\frac {1}{\\sqrt {\\alpha_ {\\tau}}} \\left(\\mathbf {x} _ {\\tau} ^ {[ T ]} - \\mathbf {x} _ {r} ^ {[ T ]} - \\frac {\\beta_ {\\tau}}{\\sqrt {1 - \\bar {\\alpha} _ {\\tau}}} \\boldsymbol {\\epsilon} _ {\\theta} (\\mathbf {x} _ {\\tau} ^ {[ T ]}, \\mathbf {x} _ {c} ^ {[ T _ {c} ]}, \\tau)\\right),\\tag{38}"
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.171,
+            0.72,
+            0.825,
+            0.756
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\boldsymbol{\\epsilon}_{\\theta}\\big(\\mathbf{X}_{\\tau}^{[T]},\\mathbf{X}_{c}^{[T_{c}]},\\tau \\big)"
+            },
+            {
+              "type": "text",
+              "content": " is an SO(3) -equivariant but translation-invariant function. It is then easy to see that "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\pmb{\\mu}_{\\theta}(\\mathbf{X}_{\\tau}^{[T]},\\mathbf{X}_{c}^{[T_{c}]},\\tau)"
+            },
+            {
+              "type": "text",
+              "content": " meets the SE(3)-equivariance as desired."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.171,
+            0.763,
+            0.826,
+            0.792
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proposition A.2.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " With such parameterization, optimizing the variational lower bound is equivalent to optimizing the following objective, up to certain re-weighting:"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 20,
+          "bbox": [
+            0.396,
+            0.804,
+            0.825,
+            0.823
+          ],
+          "image_path": "images/page_17_equation_20.jpg",
+          "content": "\\mathcal {L} = \\| \\boldsymbol {\\epsilon} _ {\\theta} (\\mathbf {x} _ {\\tau} ^ {[ T ]}, \\mathbf {x} _ {c} ^ {[ T _ {c} ]}, \\tau) - \\boldsymbol {\\epsilon} \\| _ {2} ^ {2}.\\tag{39}"
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.171,
+            0.856,
+            0.826,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof. We define "
+            },
+            {
+              "type": "equation_inline",
+              "content": "q(\\mathbf{x}_{\\tau}^{[T]}|\\mathbf{x}_{\\tau -1}^{[T]}) := \\mathcal{N}(\\mathbf{x}_{\\tau}^{[T]};\\mathbf{x}_{r} + \\sqrt{1 - \\beta_{\\tau}} (\\mathbf{x}_{\\tau -1}^{[T]} - \\mathbf{x}_{r}),\\beta_{\\tau}\\mathbf{I})"
+            },
+            {
+              "type": "text",
+              "content": " , which yields "
+            },
+            {
+              "type": "equation_inline",
+              "content": "q(\\mathbf{x}_{\\tau}^{[T]}|\\mathbf{x}_{0}^{[T]}) = \\mathcal{N}(\\mathbf{x}_{\\tau}^{[T]};\\mathbf{x}_{r} + \\sqrt{\\bar{\\alpha}_{\\tau}} (\\mathbf{x}_{0}^{[T]} - \\mathbf{x}_{r}),(1 - \\bar{\\alpha}_{\\tau})\\mathbf{I})"
+            },
+            {
+              "type": "text",
+              "content": " . The proof then generally follows [18] but with all latent variables in [18] being replaced by "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}_{\\tau}^{[T]} - \\mathbf{X}_{\\tau}^{[T]}"
+            },
+            {
+              "type": "text",
+              "content": " . Then the terms in the VLB are"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 22,
+          "bbox": [
+            0.491,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.809,
+            0.793,
+            0.824,
+            0.805
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "□"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.172,
+            0.093,
+            0.238,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "given by,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 2,
+          "bbox": [
+            0.172,
+            0.11,
+            0.832,
+            0.176
+          ],
+          "image_path": "images/page_18_equation_2.jpg",
+          "content": "\\begin{array}{l} \\mathcal {L} _ {\\tau - 1} = D _ {\\mathrm{KL}} (q (\\mathbf {x} _ {\\tau - 1} ^ {[ T ]} \\mid \\mathbf {x} _ {\\tau} ^ {[ T ]}, \\mathbf {x} _ {0} ^ {[ T ]}) \\| p _ {\\theta} (\\mathbf {x} _ {\\tau - 1} ^ {[ T ]} \\mid \\mathbf {x} _ {\\tau} ^ {[ T ]})), \\\\ \\quad = \\mathbb {E} _ {\\mathbf {x} _ {0} ^ {[ T ]}, \\boldsymbol {\\epsilon}} \\left[ \\frac {1}{2 \\sigma_ {\\tau} ^ {2}} \\left\\| \\mathbf {x} _ {r} ^ {[ T ]} + \\frac {1}{\\sqrt {\\alpha_ {\\tau}}} \\left(\\mathbf {x} _ {\\tau} ^ {[ T ]} (\\mathbf {x} _ {0} ^ {[ T ]}, \\boldsymbol {\\epsilon}, \\mathbf {x} _ {c} ^ {[ T _ {c} ]}) - \\mathbf {x} _ {r} ^ {[ T ]} - \\frac {\\beta_ {\\tau}}{\\sqrt {1 - \\bar {\\alpha} _ {\\tau}}} \\boldsymbol {\\epsilon}\\right) - \\boldsymbol {\\mu} _ {\\theta} (\\mathbf {x} _ {\\tau} ^ {[ T ]}, \\tau) \\right\\| ^ {2} \\right], \\end{array} \\tag {40}\\tag{40}"
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.796,
+            0.174,
+            0.825,
+            0.188
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(41)"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.212,
+            0.191,
+            0.825,
+            0.291
+          ],
+          "image_path": "images/page_18_equation_4.jpg",
+          "content": "\\begin{array}{r l} & {= \\mathbb {E} _ {\\mathbf {x} _ {0} ^ {[ T ]}, \\boldsymbol {\\epsilon}} \\Bigg [ \\frac {1}{2 \\sigma_ {\\tau} ^ {2}} \\Bigg \\| \\mathbf {x} _ {r} ^ {[ T ]} + \\frac {1}{\\sqrt {\\alpha_ {\\tau}}} \\Bigg (\\mathbf {x} _ {\\tau} ^ {[ T ]} - \\mathbf {x} _ {r} ^ {[ T ]} - \\frac {\\beta_ {\\tau}}{\\sqrt {1 - \\bar {\\alpha} _ {\\tau}}} \\boldsymbol {\\epsilon} \\Bigg)} \\\\ & {\\qquad \\qquad \\qquad - \\mathbf {x} _ {r} ^ {[ T ]} - \\frac {1}{\\sqrt {\\alpha_ {\\tau}}} \\Bigg (\\mathbf {x} _ {\\tau} ^ {[ T ]} - \\mathbf {x} _ {r} ^ {[ T ]} - \\frac {\\beta_ {\\tau}}{1 - \\bar {\\alpha} _ {\\tau}} \\boldsymbol {\\epsilon} _ {\\theta} (\\mathbf {x} _ {\\tau} ^ {[ T ]}, \\mathbf {x} _ {c} ^ {[ T _ {c} ]}, \\tau) \\Bigg) \\Bigg \\| ^ {2} \\Bigg ],} \\end{array}\\tag{42}"
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.214,
+            0.294,
+            0.824,
+            0.329
+          ],
+          "image_path": "images/page_18_equation_5.jpg",
+          "content": "= \\mathbb {E} _ {\\mathbf {x} _ {0} ^ {[ T ]}, \\boldsymbol {\\epsilon}} \\left[ \\frac {\\beta_ {\\tau} ^ {2}}{2 \\sigma_ {\\tau} ^ {2} \\alpha_ {\\tau} (1 - \\bar {\\alpha} _ {\\tau})} \\| \\boldsymbol {\\epsilon} - \\boldsymbol {\\epsilon} _ {\\theta} (\\mathbf {x} _ {\\tau} ^ {[ T ]}, \\mathbf {x} _ {c} ^ {[ T _ {c} ]}, \\tau) \\| ^ {2} \\right],\\tag{43}"
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.171,
+            0.333,
+            0.826,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "which is equivalent to Eq. 39 up to certain re-weighting factors. For "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{L}_{\\mathcal{T}} ="
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "equation_inline",
+              "content": "D_{\\mathrm{KL}}(q(\\mathbf{x}_{\\mathcal{T}}^{[T]}| \\mathbf{x}_{0}^{[T]}) \\| p(\\mathbf{x}_{\\mathcal{T}}^{[T]}))"
+            },
+            {
+              "type": "text",
+              "content": " , it is does not contribute to the gradient since it is irrelevant to θ, and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}_{r}"
+            },
+            {
+              "type": "text",
+              "content": " is also cancelled out in computing the KL, thus stopping the gradient from passing to η and γ ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.171,
+            0.393,
+            0.826,
+            0.435
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Analogous to the unconditional case, we have the following proposition, indicating that if the base distribution is SE(3)-equivariant and the transition kernel is SE(3) -equivariant, then the marginal is also SE(3) -equivariant."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.44,
+            0.826,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proposition A.3.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " If the base distribution "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\mathcal{T}}(\\mathbf{x}_{\\mathcal{T}}^{[T]} \\mid \\mathbf{x}_c^{[T_c]})"
+            },
+            {
+              "type": "text",
+              "content": " is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "SE(3)"
+            },
+            {
+              "type": "text",
+              "content": " -equivariant and the transition kernels "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\tau -1}(\\mathbf{x}_{\\tau -1}^{[T]}\\mid \\mathbf{x}_{\\tau}^{[T]},\\mathbf{x}_{c}^{[T_{c}]})"
+            },
+            {
+              "type": "text",
+              "content": " of all diffusion steps "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tau \\in \\{1,\\dots ,\\mathcal{T}\\}"
+            },
+            {
+              "type": "text",
+              "content": " are "
+            },
+            {
+              "type": "equation_inline",
+              "content": "SE(3)"
+            },
+            {
+              "type": "text",
+              "content": " -equivariant, then the marginal6 "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\tau}(\\mathbf{x}_{\\tau}^{[T]} \\mid \\mathbf{x}_{c}^{[T_{c}]})"
+            },
+            {
+              "type": "text",
+              "content": " at any diffusion step "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tau \\in \\{0,\\dots ,\\mathcal{T}\\}"
+            },
+            {
+              "type": "text",
+              "content": " is "
+            },
+            {
+              "type": "equation_inline",
+              "content": "SE(3)"
+            },
+            {
+              "type": "text",
+              "content": " -equivariant."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.172,
+            0.508,
+            0.497,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof. The proof is similarly given by induction."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.171,
+            0.53,
+            0.826,
+            0.561
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Induction base.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " When "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tau = \\mathcal{T}"
+            },
+            {
+              "type": "text",
+              "content": " , the distribution is the base distribution "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p_{\\mathcal{T}}(\\mathbf{x}_{\\mathcal{T}}^{[T]} \\mid \\mathbf{x}_{c}^{[T_c]})"
+            },
+            {
+              "type": "text",
+              "content": " is SE(3) equivariant, as it is designed."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.171,
+            0.568,
+            0.826,
+            0.598
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Induction step.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Suppose the marginal at diffusion step "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\tau ,i.e.,p_{\\tau}(\\mathbf{x}_{\\tau}^{[T]}|\\mathbf{x}_{c}^{[T_{c}]})"
+            },
+            {
+              "type": "text",
+              "content": " , is SE(3)-equivariant, then we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 12,
+          "bbox": [
+            0.184,
+            0.6,
+            0.825,
+            0.621
+          ],
+          "image_path": "images/page_18_equation_12.jpg",
+          "content": "p _ {\\tau - 1} (\\mathbf {R x} _ {\\tau - 1} ^ {[ T ]} + \\mathbf {r} \\mid \\mathbf {R x} _ {c} ^ {[ T _ {c} ]} + \\mathbf {r})\\tag{44}"
+        },
+        {
+          "type": "equation",
+          "index": 13,
+          "bbox": [
+            0.173,
+            0.623,
+            0.825,
+            0.653
+          ],
+          "image_path": "images/page_18_equation_13.jpg",
+          "content": "= \\int p _ {\\tau - 1} (\\mathbf {R} \\mathbf {x} _ {\\tau - 1} ^ {[ T ]} + \\mathbf {r} \\mid \\mathbf {x} _ {\\tau} ^ {[ T ]}, \\mathbf {R} \\mathbf {x} _ {c} ^ {[ T _ {c} ]} + \\mathbf {r}) p _ {\\tau} (\\mathbf {x} _ {\\tau} ^ {[ T ]} \\mid \\mathbf {R} \\mathbf {x} _ {c} ^ {[ T _ {c} ]} + \\mathbf {r}) \\mathrm{d} \\mathbf {x} _ {\\tau} ^ {[ T ]},\\tag{45}"
+        },
+        {
+          "type": "equation",
+          "index": 14,
+          "bbox": [
+            0.174,
+            0.656,
+            0.891,
+            0.699
+          ],
+          "image_path": "images/page_18_equation_14.jpg",
+          "content": "= \\int p _ {\\tau - 1} (\\mathbf {R} \\mathbf {x} _ {\\tau - 1} ^ {[ T ]} + \\mathbf {r} \\mid \\mathbf {R} (\\mathbf {R} ^ {- 1} (\\mathbf {x} _ {\\tau} ^ {[ T ]} - \\mathbf {r})) + \\mathbf {r}, \\mathbf {R} \\mathbf {x} _ {c} ^ {[ T _ {c} ]} + \\mathbf {r}) p _ {\\tau} (\\mathbf {R} (\\mathbf {R} ^ {- 1} (\\mathbf {x} _ {\\tau} ^ {[ T ]} - \\mathbf {r})) + \\mathbf {r} \\mid \\mathbf {R} \\mathbf {x} _ {c} ^ {[ T _ {c} ]} + \\mathbf {r}) \\mathrm{d} \\mathbf {x} _ {\\tau} ^ {[ T ]},\\tag{46}"
+        },
+        {
+          "type": "equation",
+          "index": 15,
+          "bbox": [
+            0.173,
+            0.704,
+            0.824,
+            0.734
+          ],
+          "image_path": "images/page_18_equation_15.jpg",
+          "content": "= \\int p _ {\\tau - 1} (\\mathbf {x} _ {\\tau - 1} ^ {[ T ]} \\mid \\mathbf {R} ^ {- 1} (\\mathbf {x} _ {\\tau} ^ {[ T ]} - \\mathbf {r}), \\mathbf {x} _ {c} ^ {[ T _ {c} ]}) p _ {\\tau} (\\mathbf {R} ^ {- 1} (\\mathbf {x} _ {\\tau} ^ {[ T ]} - \\mathbf {r}) \\mid \\mathbf {x} _ {c} ^ {[ T _ {c} ]}) \\mathrm{d} \\mathbf {x} _ {\\tau} ^ {[ T ]},\\tag{47}"
+        },
+        {
+          "type": "equation",
+          "index": 16,
+          "bbox": [
+            0.173,
+            0.736,
+            0.824,
+            0.766
+          ],
+          "image_path": "images/page_18_equation_16.jpg",
+          "content": "= \\int p _ {\\tau - 1} (\\mathbf {x} _ {\\tau - 1} ^ {[ T ]} \\mid \\mathbf {y} _ {\\tau} ^ {[ T ]}, \\mathbf {x} _ {c} ^ {[ T _ {c} ]}) p _ {\\tau} (\\mathbf {y} _ {\\tau} ^ {[ T ]} \\mid \\mathbf {x} _ {c} ^ {[ T _ {c} ]}) \\det (\\mathbf {R}) \\mathrm{d} \\mathbf {y} _ {\\tau} ^ {[ T ]},\\tag{48}"
+        },
+        {
+          "type": "equation",
+          "index": 17,
+          "bbox": [
+            0.173,
+            0.768,
+            0.824,
+            0.79
+          ],
+          "image_path": "images/page_18_equation_17.jpg",
+          "content": "= p _ {\\tau - 1} (\\mathbf {x} _ {\\tau - 1} ^ {[ T ]} \\mid \\mathbf {x} _ {c} ^ {[ T _ {c} ]}),\\tag{49}"
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.172,
+            0.793,
+            0.354,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "which concludes the proof."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.172,
+            0.823,
+            0.434,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.3 Optimizable Equivariant Prior"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.171,
+            0.848,
+            0.825,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theorem A.4.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " The prior implemented by the parameterization in Eq. 9, 10, and 11 subsumes CoM-based priors and fixed point-wise priors."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 21,
+          "bbox": [
+            0.171,
+            0.883,
+            0.826,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "Here the marginal refers to marginalizing the intermediate states in previous diffusion steps, while still being conditional on the input condition "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}_c^{[T_c]}"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 22,
+          "bbox": [
+            0.491,
+            0.936,
+            0.51,
+            0.948
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.092,
+            0.815,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof. We repeat the parameterizations specified by Eq. 9, 10, and 11 below for better readability."
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 1,
+          "bbox": [
+            0.332,
+            0.112,
+            0.825,
+            0.147
+          ],
+          "image_path": "images/page_19_equation_1.jpg",
+          "content": "\\mathbf {x} _ {r} ^ {(t)} = \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} \\hat {\\mathbf {x}} _ {c} ^ {(s)}, \\quad \\text {s.t.} \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} = \\mathbf {1} _ {N},\\tag{50}"
+        },
+        {
+          "type": "equation",
+          "index": 2,
+          "bbox": [
+            0.351,
+            0.157,
+            0.825,
+            0.177
+          ],
+          "image_path": "images/page_19_equation_2.jpg",
+          "content": "\\mathbf {W} _ {t, s} = \\left[ \\boldsymbol {\\gamma} \\otimes \\hat {\\mathbf {h}} _ {c} ^ {[ T _ {c} ]} \\right] _ {t, s} \\in \\mathbb {R} ^ {N},\\tag{51}"
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.346,
+            0.18,
+            0.825,
+            0.22
+          ],
+          "image_path": "images/page_19_equation_3.jpg",
+          "content": "\\mathbf {w} ^ {(t, s)} = \\left\\{ \\begin{array}{l l} \\mathbf {W} _ {t, s} & s <   T _ {c} - 1, \\\\ \\mathbf {1} _ {N} - \\sum_ {s = 0} ^ {T _ {c} - 2} \\mathbf {W} _ {t, s} & s = T _ {c} - 1. \\end{array} \\right.\\tag{52}"
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.171,
+            0.224,
+            0.826,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We first show "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}_{r}^{[T]}"
+            },
+            {
+              "type": "text",
+              "content": " can reduce to the CoM-based priors. Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\mathbf{x}}_c^{(s)} = \\mathrm{CoM}(\\mathbf{x}_c^{(s)}),\\hat{\\mathbf{h}}_c^{(s)} = \\frac{1}{T_c}\\mathbf{1}_N"
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma^{(t)} = 1"
+            },
+            {
+              "type": "text",
+              "content": " . In this case,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.224,
+            0.266,
+            0.825,
+            0.3
+          ],
+          "image_path": "images/page_19_equation_5.jpg",
+          "content": "\\mathbf {x} _ {r} ^ {(t)} = \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} \\hat {\\mathbf {x}} _ {c} ^ {(s)},\\tag{53}"
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.255,
+            0.302,
+            0.825,
+            0.34
+          ],
+          "image_path": "images/page_19_equation_6.jpg",
+          "content": "= \\sum_ {s \\in [ T _ {c} - 1 ]} \\gamma^ {(t)} \\frac {1}{T _ {c}} \\mathbf {1} _ {N} \\mathrm{CoM} (\\mathbf {x} _ {c} ^ {(s)}) + (\\mathbf {1} _ {N} - \\sum_ {s \\in [ T _ {c} - 1 ]} \\gamma^ {(t)} \\frac {1}{T _ {c}} \\mathbf {1} _ {N}) \\mathrm{CoM} (\\mathbf {x} _ {c} ^ {(T _ {c} - 1)}),\\tag{54}"
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.255,
+            0.343,
+            0.825,
+            0.381
+          ],
+          "image_path": "images/page_19_equation_7.jpg",
+          "content": "= \\sum_ {s \\in [ T _ {c} - 1 ]} \\frac {1}{T _ {c}} \\mathbf {1} _ {N} \\mathrm{CoM} (\\mathbf {x} _ {c} ^ {(s)}) + (\\mathbf {1} _ {N} - \\frac {T _ {c} - 1}{T _ {c}} \\mathbf {1} _ {N}) \\mathrm{CoM} (\\mathbf {x} _ {c} ^ {(T _ {c} - 1)}),\\tag{55}"
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.255,
+            0.384,
+            0.825,
+            0.422
+          ],
+          "image_path": "images/page_19_equation_8.jpg",
+          "content": "= \\sum_ {s \\in [ T _ {c} - 1 ]} \\frac {1}{T _ {c}} \\mathbf {1} _ {N} \\mathrm{CoM} (\\mathbf {x} _ {c} ^ {(s)}) + \\frac {1}{T _ {c}} \\mathbf {1} _ {N} \\mathrm{CoM} (\\mathbf {x} _ {c} ^ {(T _ {c} - 1)}),\\tag{56}"
+        },
+        {
+          "type": "equation",
+          "index": 9,
+          "bbox": [
+            0.254,
+            0.426,
+            0.825,
+            0.463
+          ],
+          "image_path": "images/page_19_equation_9.jpg",
+          "content": "= \\frac {1}{T _ {c}} \\sum_ {s \\in [ T _ {c} ]} \\mathrm{CoM} (\\mathbf {x} _ {c} ^ {(s)}),\\tag{57}"
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.171,
+            0.471,
+            0.825,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\frac{1}{T_c}\\sum_{s\\in [T_c]} \\mathrm{CoM}(\\mathbf{x}_c^{(s)})"
+            },
+            {
+              "type": "text",
+              "content": " is the generalization of the CoM-based priors [21, 13] in the multiple frame conditioning scenario, which reduces to "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathrm{CoM}(\\mathbf{x}_c^{(0)})"
+            },
+            {
+              "type": "text",
+              "content": " when "
+            },
+            {
+              "type": "equation_inline",
+              "content": "T_{c} = 1"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.171,
+            0.514,
+            0.824,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To show "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}_{r}^{[T]}"
+            },
+            {
+              "type": "text",
+              "content": " can reduce to fixed point-wise priors is straightforward. Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\mathbf{x}}_{c}^{(s)} = \\mathbf{x}_{c}^{(s)},\\hat{\\mathbf{h}}^{[T_{c}]} ="
+            },
+            {
+              "type": "text",
+              "content": " Onehot "
+            },
+            {
+              "type": "equation_inline",
+              "content": "(s^{*})\\mathbf{1}_{T_{c}\\times N}"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\gamma^{(t)} = 1, \\forall t"
+            },
+            {
+              "type": "text",
+              "content": " . Then "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{w}^{(t,s)} = \\mathrm{Onehot}(s^{*})\\mathbf{1}_{T_{c}\\times N}"
+            },
+            {
+              "type": "text",
+              "content": " . Therefore,"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 12,
+          "bbox": [
+            0.374,
+            0.552,
+            0.825,
+            0.587
+          ],
+          "image_path": "images/page_19_equation_12.jpg",
+          "content": "\\mathbf {x} _ {r} ^ {(t)} = \\sum_ {s \\in [ T _ {c} ]} \\mathbf {w} ^ {(t, s)} \\mathbf {x} _ {c} ^ {(s)},\\tag{58}"
+        },
+        {
+          "type": "equation",
+          "index": 13,
+          "bbox": [
+            0.405,
+            0.59,
+            0.824,
+            0.625
+          ],
+          "image_path": "images/page_19_equation_13.jpg",
+          "content": "= \\sum_ {s \\in [ T _ {c} ]} \\mathrm{Onehot} (s ^ {*}) \\mathbf {1} _ {T _ {c} \\times N} \\mathbf {x} _ {c} ^ {(s)},\\tag{59}"
+        },
+        {
+          "type": "equation",
+          "index": 14,
+          "bbox": [
+            0.406,
+            0.627,
+            0.825,
+            0.646
+          ],
+          "image_path": "images/page_19_equation_14.jpg",
+          "content": "= \\mathbf {x} _ {c} ^ {(s ^ {*})},\\tag{60}"
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.171,
+            0.652,
+            0.826,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{X}_{C}^{(s^{*})}"
+            },
+            {
+              "type": "text",
+              "content": " is the point-wise equivariant prior, and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "s^{*}\\in[T_{c}]"
+            },
+            {
+              "type": "text",
+              "content": " is the frame index in the conditioning trajectory for this specific prior. □"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.171,
+            0.697,
+            0.691,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We also provide an illustrative comparison of these equivariant priors in Fig. 3."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.172,
+            0.728,
+            0.366,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "A.4 Proof of Theorem 4.1"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.171,
+            0.752,
+            0.825,
+            0.786
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theorem 4.1",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (SE(3)-equivariance of EGTN). Let "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{x}^{\\prime [T]},\\mathbf{h}^{\\prime [T]} = f_{\\mathrm{EGTN}}\\left(\\mathbf{x}^{[T]},\\mathbf{h}^{[T]},\\mathcal{E}\\right)"
+            },
+            {
+              "type": "text",
+              "content": " . Then we have "
+            },
+            {
+              "type": "equation_inline",
+              "content": "g\\cdot \\mathbf{x}^{\\prime [T]},\\mathbf{h}^{\\prime [T]} = f_{\\mathrm{EGTN}}\\left(g\\cdot \\mathbf{x}^{[T]},\\mathbf{h}^{[T]},\\mathcal{E}\\right),\\forall g\\in SE(3)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.171,
+            0.8,
+            0.826,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Proof. f"
+            },
+            {
+              "type": "text",
+              "content": "EGTN",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " is a stack of L EGNN and temporal attention layer in alternated fashion, formally written as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f_{\\mathrm{EGTN}} = \\underbrace{f_{\\mathrm{attn}} \\circ f_{\\mathrm{EGNN}} \\circ \\cdots \\circ f_{\\mathrm{attn}} \\circ f_{\\mathrm{EGNN}}} _{L \\times (f_{\\mathrm{attn}} \\circ f_{\\mathrm{EGNN}})}"
+            },
+            {
+              "type": "text",
+              "content": " . Since the chain of SE(3) -equivariant"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.171,
+            0.846,
+            0.826,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "function is also SE(3)-equivariant, it suffices to prove "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f_{\\mathrm{attn}}"
+            },
+            {
+              "type": "text",
+              "content": " is SE(3) -equivariant, in that the SE(3) equivariance of EGNN directly follows [43]."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.171,
+            0.881,
+            0.825,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "It is directly verified that the attention coefficients "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{a}^{(t,s)}\\in\\mathbb{R}"
+            },
+            {
+              "type": "text",
+              "content": " in Eq. 5 and the query "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{q}^{[T]}"
+            },
+            {
+              "type": "text",
+              "content": " , key "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{k}^{[T]}"
+            },
+            {
+              "type": "text",
+              "content": " and value "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{v}^{[T]}"
+            },
+            {
+              "type": "text",
+              "content": " are all SE(3) -invariant, since they are derived based on the SE(3) -invariant input"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 22,
+          "bbox": [
+            0.489,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.201,
+            0.099,
+            0.802,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.201,
+                0.099,
+                0.802,
+                0.245
+              ],
+              "image_path": "images/page_20_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.171,
+                0.26,
+                0.825,
+                0.29
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 3: An illustration of different equivariant priors. For simplicity in the chart here we only illustrate the case when "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "N = 3"
+                },
+                {
+                  "type": "text",
+                  "content": " and "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "T_{c} = 1, T = 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.315,
+            0.826,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{h}^{[T]}"
+            },
+            {
+              "type": "text",
+              "content": " . This directly leads to the SE(3)-invariance of the updated node feature "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{h}^{\\prime}[T]"
+            },
+            {
+              "type": "text",
+              "content": " . For the updated coordinates,"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "equation",
+          "index": 3,
+          "bbox": [
+            0.258,
+            0.354,
+            0.825,
+            0.38
+          ],
+          "image_path": "images/page_20_equation_3.jpg",
+          "content": "\\mathbf {x} _ {\\mathrm{tr}} ^ {\\prime (t)} = \\mathbf {x} _ {\\mathrm{tr}} ^ {(t)} + \\sum_ {s \\in [ T ]} \\mathbf {a} _ {\\mathrm{tr}} ^ {(t, s)} \\varphi_ {\\mathbf {x}} (\\mathbf {v} _ {\\mathrm{tr}} ^ {(t, s)}) (\\mathbf {x} _ {\\mathrm{tr}} ^ {(t)} - \\mathbf {x} _ {\\mathrm{tr}} ^ {(s)}),\\tag{61}"
+        },
+        {
+          "type": "equation",
+          "index": 4,
+          "bbox": [
+            0.291,
+            0.383,
+            0.825,
+            0.409
+          ],
+          "image_path": "images/page_20_equation_4.jpg",
+          "content": "= \\mathbf {R} \\mathbf {x} ^ {(t)} + \\mathbf {r} + \\sum_ {s \\in [ T ]} \\mathbf {a} ^ {(t, s)} \\varphi_ {\\mathbf {x}} (\\mathbf {v} ^ {(t, s)}) (\\mathbf {R} \\mathbf {x} ^ {(t)} + \\mathbf {r} - \\mathbf {R} \\mathbf {x} ^ {(s)} - \\mathbf {r}),\\tag{62}"
+        },
+        {
+          "type": "equation",
+          "index": 5,
+          "bbox": [
+            0.292,
+            0.412,
+            0.825,
+            0.444
+          ],
+          "image_path": "images/page_20_equation_5.jpg",
+          "content": "= \\mathbf {R} \\mathbf {x} ^ {(t)} + \\mathbf {r} + \\mathbf {R} \\left(\\sum_ {s \\in [ T ]} \\mathbf {a} ^ {(t, s)} \\varphi_ {\\mathbf {x}} (\\mathbf {v} ^ {(t, s)}) (\\mathbf {x} ^ {(t)} - \\mathbf {x} ^ {(s)})\\right),\\tag{63}"
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.292,
+            0.446,
+            0.825,
+            0.5
+          ],
+          "image_path": "images/page_20_equation_6.jpg",
+          "content": "\\begin{array}{r l} & {= \\mathbf {R} \\left(\\mathbf {x} ^ {(t)} + \\sum_ {s \\in [ T ]} \\mathbf {a} ^ {(t, s)} \\varphi_ {\\mathbf {x}} (\\mathbf {v} ^ {(t, s)}) (\\mathbf {x} ^ {(t)} - \\mathbf {x} ^ {(s)})\\right) + \\mathbf {r},} \\\\ & {= \\mathbf {R} \\mathbf {x} ^ {\\prime (t)} + \\mathbf {r},} \\end{array}\\tag{64}"
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.796,
+            0.484,
+            0.825,
+            0.498
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(65)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.511,
+            0.825,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where the variables with subscript tr refers to their transformed counterparts when the input "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{x}^{[T]}"
+            },
+            {
+              "type": "text",
+              "content": " is transformed into "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{Rx}^{[T]} + \\mathbf{r}"
+            },
+            {
+              "type": "text",
+              "content": " . Thus it completes the proof of SE(3) -equivariance of the temporal attention "
+            },
+            {
+              "type": "equation_inline",
+              "content": "f_{\\mathrm{attn}}"
+            },
+            {
+              "type": "text",
+              "content": " and hence the entire f"
+            },
+            {
+              "type": "text",
+              "content": "EGTN",
+              "styles": [
+                "subscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.172,
+            0.6,
+            0.456,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "B More Details on Experiments"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.172,
+            0.632,
+            0.358,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "B.1 Compute Resources"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.171,
+            0.659,
+            0.827,
+            0.702
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We use Distributed Data Parallel on 4 Nvidia A6000 GPUs to train all the models. The training on NBody and ETH-UCY take around 12 hours while each MD17 training phase takes about a day. Our CPUs were standard intel CPUs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.172,
+            0.721,
+            0.348,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "B.2 Hyper-parameters"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.171,
+            0.747,
+            0.826,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We provide the detailed hyper-parameters of GeoTDM in Table 7. We adopt Adam optimizer with betas (0.9, 0.999) and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\epsilon = 10^{-8}"
+            },
+            {
+              "type": "text",
+              "content": " . For all experiments, we use the linear noise schedule per [18] with "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\beta_{\\mathrm{start}} = 0.02"
+            },
+            {
+              "type": "text",
+              "content": " and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\beta_{\\mathrm{end}} = 0.0001"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 15,
+          "bbox": [
+            0.183,
+            0.827,
+            0.815,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 14,
+              "bbox": [
+                0.301,
+                0.804,
+                0.696,
+                0.82
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 7: Hyper-parameters of GeoTDM in the experiments."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 15,
+              "bbox": [
+                0.183,
+                0.827,
+                0.815,
+                0.897
+              ],
+              "image_path": "images/page_20_table_15.jpg",
+              "content": "<table><tbody><tr><td></td><td>n_layer</td><td>hidden t</td><td>ime_emb_di</td><td>m T</td><td>batch_size</td><td>learning_rate</td></tr><tr><td>N-body</td><td>6</td><td>128</td><td>32</td><td>1000</td><td>128</td><td>0.0001</td></tr><tr><td>MD</td><td>6</td><td>128</td><td>32</td><td>1000</td><td>128</td><td>0.0001</td></tr><tr><td>ETH</td><td>4</td><td>64</td><td>32</td><td>100</td><td>100</td><td>0.0005</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 16,
+          "bbox": [
+            0.489,
+            0.936,
+            0.509,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.172,
+            0.092,
+            0.284,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "B.3 Baselines"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.17,
+            0.116,
+            0.828,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For the frame-to-frame prediction models, including RF [27], EGNN [43], TFN [56], and SE(3)- Transformer [9], we adopt the implementation in the codebase maintained by [43]. To yield a strong comparison, instead of taking one frame as input to directly predict the final frame, we employ a discretized NeuralODE [4]-style training and inference procedure. In particular, we train the models with position "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{x}^{(t)}"
+            },
+            {
+              "type": "text",
+              "content": " and velocity (computed as the difference of the current and previous frame, i.e., "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{v}^{(t)} = \\mathbf{x}^{(t)} - \\mathbf{x}^{(t - 1)})"
+            },
+            {
+              "type": "text",
+              "content": " as input to predict the next velocity "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\mathbf{v}}(t + 1)"
+            },
+            {
+              "type": "text",
+              "content": " . The position for the next step is integrated as "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\mathbf{x}}^{(t + 1)} = \\mathbf{x}^{(t)} + \\hat{\\mathbf{v}}^{(t + 1)}"
+            },
+            {
+              "type": "text",
+              "content": " . The training loss is computed as the Mean Squared Error (MSE) between the predicted position "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\hat{\\mathbf{x}}(t + 1)"
+            },
+            {
+              "type": "text",
+              "content": " and the ground truth position "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathbf{x}_{\\mathrm{gt}}^{(t + 1)}"
+            },
+            {
+              "type": "text",
+              "content": " . In inference time, a rollout prediction is conducted, which iteratively predict the next step by feeding the predicted position and velocity at the current step, for a total of T steps. We follow the hyper-parameter tuning guideline for these baselines by [16] which conduct a random search over the space spanned by the number of layers in {2, 4, 6, 8}, the hidden dimension {32, 64, 128}, learning rate "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\{5e-3,1e-3,5e-4,1e-4\\}"
+            },
+            {
+              "type": "text",
+              "content": " and batch size 32, 64, 128, 256, and select the model with best performance. All models are trained towards convergence with an early-stopping counter of 5, with validation performed every 20 epochs."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.325,
+            0.826,
+            0.354
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For EqMotion, we directly adopt the code by [62] and their suggested hyper-parameters for the N-body datasets and MD17 datasets."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.359,
+            0.828,
+            0.527
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "For SVAE [67] and SGAN [14], these methods are originally developed for the pedestrian trajectory forecasting task. The backbone model that processes the input trajectory consists of social pooling operation and GRU or LSTM blocks for temporal processing. In order the make them favorable in tackling geometric systems which additionally include node features and edge features, we replace the social pooling operations by MPNNs [11] in both encoder (or discriminator) and decoder (or generator) to synthesize the information on the geometric graph. The temporal module is still kept as GRU for SVAE and LSTM for SGAN, following their original implementations. We also search over the best hyper-parameters which additionally involve the KL-divergence weight in {1, 0.1, 0.01, 0.001} for SVAE according to the validation ELBO. For EGVAE, we replace the MPNNs in SVAE by EGNN [43], and restructured the latent space of the prior with both equivariant and invariant latent features. By this means, EGVAE is also guaranteed to model an equivariant distribution in the conditional case and an invariant distribution in the unconditional case."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.172,
+            0.541,
+            0.264,
+            0.556
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "B.4 Model"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.172,
+            0.566,
+            0.455,
+            0.582
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In detail, the EGCL layer [43] is given by:"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 6,
+          "bbox": [
+            0.362,
+            0.587,
+            0.825,
+            0.605
+          ],
+          "image_path": "images/page_21_equation_6.jpg",
+          "content": "\\mathbf {m} _ {i j} = \\varphi_ {\\mathbf {m}} \\left(\\mathbf {h} _ {i}, \\mathbf {h} _ {j}, \\| \\mathbf {x} _ {i} - \\mathbf {x} _ {j} \\|, \\mathbf {e} _ {i j}\\right),\\tag{66}"
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.373,
+            0.608,
+            0.825,
+            0.655
+          ],
+          "image_path": "images/page_21_equation_7.jpg",
+          "content": "\\mathbf {h} _ {i} ^ {\\prime} = \\varphi_ {\\mathbf {h}} \\left(\\mathbf {h} _ {i}, \\sum_ {j \\in \\mathcal {N} (i)} \\mathbf {m} _ {i j}\\right),\\tag{67}"
+        },
+        {
+          "type": "equation",
+          "index": 8,
+          "bbox": [
+            0.374,
+            0.657,
+            0.825,
+            0.691
+          ],
+          "image_path": "images/page_21_equation_8.jpg",
+          "content": "\\mathbf {x} _ {i} ^ {\\prime} = \\mathbf {x} _ {i} + \\sum_ {j \\in \\mathcal {N} (i)} \\varphi_ {\\mathbf {x}} \\left(\\mathbf {m} _ {i j}\\right) \\left(\\mathbf {x} _ {i} - \\mathbf {x} _ {j}\\right),\\tag{68}"
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.171,
+            0.697,
+            0.826,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varphi_{\\mathbf{m}},\\varphi_{\\mathbf{h}}"
+            },
+            {
+              "type": "text",
+              "content": " , and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\varphi_{\\mathbf{x}}"
+            },
+            {
+              "type": "text",
+              "content": " are all MLPs. We also provide a schematic of our proposed EGTN in Fig. 4 for better illustration."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.172,
+            0.741,
+            0.536,
+            0.757
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "B.5 Evaluation Metrics in the Unconditional Case"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.171,
+            0.767,
+            0.79,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "All these metrics are evaluated on a set of model samples with the same size as the testing set."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.171,
+            0.787,
+            0.829,
+            0.915
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Marginal score",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " is computed as the absolute difference of two empirical probability density functions. Practically, we collect the x, y, z coordinates at each time step marginalized over all nodes in all systems in the predictions and the ground truth (testing set). Then we split the collection into 50 bins and compute the MAE in each bin, finally averaged across all time steps to obtain the score. Note that on MD17, instead of computing the pdf on coordinates, we compute the pdf on the length of the chemical bonds, which is a clearer signal that correlates to the validity of the generated MD trajectory, since during MD simulation the bond lengths are usually stable with very small vibrations. Marginal score gives a broad statistical measurement how each dimension of the generated samples align with the original data."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.489,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.194,
+            0.093,
+            0.8,
+            0.288
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.194,
+                0.093,
+                0.8,
+                0.288
+              ],
+              "image_path": "images/page_22_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.171,
+                0.304,
+                0.826,
+                0.38
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 4: Schematic of the proposed EGTN, which alternates the EGCL layer for extracting spatial interactions and the temporal attention layer for modeling temporal sequence. Additional conditional information "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{X}_{c}^{[T_{c}]}"
+                },
+                {
+                  "type": "text",
+                  "content": " and "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{h}_c^{[T_c]}"
+                },
+                {
+                  "type": "text",
+                  "content": " can also be processed using cross-attention. The relative temporal embedding "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\psi (t - s)"
+                },
+                {
+                  "type": "text",
+                  "content": " is added to the key and value. DotProd refers to dot product and Softmax is performed over indexes of S."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.405,
+            0.827,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Classification score",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " is computed as the cross-entropy loss of a sequence classification model that aims to distinguish whether the trajectory is generated by the model or from the testing set. To be specific, we construct a dataset mixed by the generated samples and the testing set, and randomly split it into 80% and 20% subsets for training and testing. Then the model is trained on the training set and the classification score is computed as the cross-entropy on the testing set. We use a 1-layer EqMotion with a classification head as the model. The classification score provided intuition on how difficult it is to distinguish the generated samples and the original data."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.508,
+            0.828,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prediction score",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " is computed as the MSE loss of a train-on-synthetic-test-on-real sequence to sequence model. In detail, we train a 1-layer EqMotion on the sampled dataset with the task of predicting the second half of the trajectory given the first half. We then evaluate the model on the testing set and report the MSE as the prediction score. Prediction score provides intuition on the capability of the generative model on generating synthetic data that well aligns with the ground truth."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.172,
+            0.597,
+            0.506,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "C More Experiments and Discussions"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.172,
+            0.628,
+            0.513,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "C.1 Model Composition for Longer Trajectory"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.171,
+            0.654,
+            0.828,
+            0.739
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Since attention is utilized to extract temporal information, the time complexity scales quadratically with the length of the input trajectory, both during training and inference. In practice, we can instead train models on shorter trajectories and compose them during inference for longer trajectories, in both unconditional and conditional cases. For target trajectories with length "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\bar{T},"
+            },
+            {
+              "type": "text",
+              "content": " we can first decompose it into K several equal-length"
+            },
+            {
+              "type": "text",
+              "content": "7",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " non-overlapping intervals with time span "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta T"
+            },
+            {
+              "type": "text",
+              "content": " . Then, for the unconditional case, we have"
+            }
+          ]
+        },
+        {
+          "type": "equation",
+          "index": 7,
+          "bbox": [
+            0.304,
+            0.745,
+            0.825,
+            0.787
+          ],
+          "image_path": "images/page_22_equation_7.jpg",
+          "content": "p (\\mathbf {x} ^ {[ T ]}) = p (\\mathbf {x} ^ {[ \\Delta T ]}) \\prod_ {k = 1} ^ {K - 1} p (\\mathbf {x} ^ {k \\Delta T + [ \\Delta T ]} \\mid \\mathbf {x} ^ {(k - 1) \\Delta T + [ \\Delta T ]}),\\tag{69}"
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.795,
+            0.827,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "by assuming mild conditional independence, where "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p(\\mathbf{x}^{[\\Delta T]})"
+            },
+            {
+              "type": "text",
+              "content": " is an unconditional model for trajectory with length "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\Delta T"
+            },
+            {
+              "type": "text",
+              "content": " , and "
+            },
+            {
+              "type": "equation_inline",
+              "content": "p(\\mathbf{x}^{k\\Delta T + [\\Delta T]} \\mid \\mathbf{x}^{(k - 1)\\Delta T + [\\Delta T]})"
+            },
+            {
+              "type": "text",
+              "content": " can be learned by a conditional model for short trajectories. The conditional case directly follows by factorizing into products of conditional distribution over shorter trajectories."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.172,
+            0.86,
+            0.704,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We provide a demonstration of such technique as gifs in the "
+            },
+            {
+              "type": "text",
+              "content": "supplementary file",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 10,
+          "bbox": [
+            0.171,
+            0.885,
+            0.827,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "In fact they do not necessarily need to be equal-length. Here we make such assumption for conciseness of the presentation."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.489,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.176,
+            0.125,
+            0.824,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.171,
+                0.096,
+                0.826,
+                0.126
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 8: The effect of diffusion steps in the unconditional generation setting (top) and conditional forecasting setting (bottom)."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.176,
+                0.125,
+                0.824,
+                0.255
+              ],
+              "image_path": "images/page_23_table_1.jpg",
+              "content": "<table><tbody><tr><td></td><td>Marginal ↓</td><td>Aspirin Classification ↑</td><td>Prediction ↓</td><td>Marginal ↓</td><td>Charged Particle Classification ↑</td><td>Prediction ↓</td></tr><tr><td>T = 100</td><td>0.808</td><td>0.0242</td><td>0.0243</td><td>0.0065</td><td>0.170</td><td>0.0118</td></tr><tr><td>T = 1000</td><td>0.726</td><td>0.0348 Aspirin</td><td>0.0212</td><td>0.0055</td><td>0.556 Charged Particle</td><td>0.00978</td></tr><tr><td>T = 100</td><td>ADE ↓ 0.110</td><td>FDE ↓ 0.198</td><td>NLL ↓ -2125.7</td><td>ADE ↓ 0.120</td><td>FDE ↓ 0.280</td><td>NLL ↓ -547.5</td></tr><tr><td>T = 1000</td><td>0.107</td><td>0.193</td><td>-3461.4</td><td>0.110</td><td>0.258</td><td>-982.7</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.172,
+            0.287,
+            0.405,
+            0.303
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "C.2 Number of Diffusion Steps"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.314,
+            0.828,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We provide results in the unconditional generation setting for "
+            },
+            {
+              "type": "equation_inline",
+              "content": "\\mathcal{T} = 100"
+            },
+            {
+              "type": "text",
+              "content": " . The results are in Table 8. Compared with the conditional setting, the unconditional generation is more challenging in that is needs to generate trajectories without any given reference geometries. We observe a drop in performance when T is decreased from 1000 to 100. However, the performance with only 100 diffusion steps is still significantly better than SVAE."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.172,
+            0.405,
+            0.326,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "C.3 Sampling Time"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.171,
+            0.432,
+            0.827,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In the table below we display the generation metrics and the inference time per batch with batch size 128 on MD17 Aspirin molecule. We compare GeoTDM with EGVAE, an autoregressive VAE-based method with EGNN as the backbone. Here GeoTDM-100 and GeoTDM-1000 refer to GeoTDM using 100 and 1000 diffusion steps, respectively."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.263,
+            0.526,
+            0.736,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 6,
+              "bbox": [
+                0.274,
+                0.504,
+                0.723,
+                0.52
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 9: Sampling runtime comparison on MD17 Aspirin molecule."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.263,
+                0.526,
+                0.736,
+                0.595
+              ],
+              "image_path": "images/page_23_table_7.jpg",
+              "content": "<table><tbody><tr><td></td><td>Marginal</td><td>Classification</td><td>Prediction</td><td>Time per batch</td></tr><tr><td>EGVAE</td><td>2.650</td><td>1.31×10<sup>-4</sup></td><td>0.0386</td><td>0.6±0.1</td></tr><tr><td>GeoTDM-100</td><td>0.808</td><td>2.42×10<sup>-2</sup></td><td>0.0243</td><td>7.9±0.8</td></tr><tr><td>GeoTDM-1000</td><td>0.726</td><td>3.48×10<sup>-2</sup></td><td>0.0212</td><td>74.2±2.1</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.614,
+            0.828,
+            0.7
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We observe that GeoTDM-100 is approximately 10 times slower than EGVAE, since the model requires 100 calls of the denoising network to generate one batch, while EGVAE consumes the same number of calls as the length of the trajectory (20 in this case) due to autoregressive modeling. Although GeoTDM is slower, the gain in performance is significant and the quality of the generated trajectory is remarkably better than that of EGVAE. When further increasing the number of diffusion steps to 1000, the performance becomes better while requiring much more compute."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.171,
+            0.704,
+            0.828,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "However, it is worth noticing that all these deep learning-based methods are significantly faster than traditional methods like DFT, which typically requires hours to even several days to converge depending on the scale of the system, according to OCP [3]. Therefore, although GeoTDM becomes slower than VAEs when using larger number of diffusion steps, it is still much faster than DFT, which indicates its practical value in generating geometric trajectories like molecular dynamics simulation."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.171,
+            0.78,
+            0.828,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The computation overhead of diffusion models compared with VAEs or GANs has been a well-known issue. We recognize enhancing the efficiency of GeoTDM as an interesting direction of future work, potentially through adopting faster solvers like DDIM [50] or DPMSolver [29], performing consistency distillation [51], or developing latent diffusion models [64] that take advantage of a more compact representation of the spatio-temporal geometric space."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.172,
+            0.87,
+            0.363,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "C.4 Standard Deviations"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.171,
+            0.897,
+            0.536,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We provide the standard deviations in Table 10 and 11."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.489,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 24,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.177,
+            0.125,
+            0.823,
+            0.191
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.171,
+                0.088,
+                0.828,
+                0.118
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 10: Conditional generation results of GeoTDM on N-body charged particle, spring, and gravity. Results (mean ± standard deviation) are computed from 5 samples."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.177,
+                0.125,
+                0.823,
+                0.191
+              ],
+              "image_path": "images/page_24_table_1.jpg",
+              "content": "<table><tbody><tr><td rowspan=\"2\"></td><td colspan=\"2\">Particle</td><td colspan=\"2\">Spring</td><td colspan=\"2\">Gravity</td></tr><tr><td>ADE</td><td>FDE</td><td>ADE</td><td>FDE</td><td>ADE</td><td>FDE</td></tr><tr><td>GeoTDM</td><td>0.110±0.014</td><td>0.258±0.032</td><td>0.0030±0.0004</td><td>0.0079±0.0010</td><td>0.256±0.015</td><td>0.613±0.034</td></tr><tr><td>SVAE</td><td>0.378±0.005</td><td>0.732±0.005</td><td>0.0120±0.0003</td><td>0.0209±0.0004</td><td>0.582±0.007</td><td>1.101±0.015</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.177,
+            0.244,
+            0.824,
+            0.341
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.171,
+                0.207,
+                0.826,
+                0.237
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 11: Conditional generation results of GeoTDM on MD17. Results (mean ± standard deviation) are computed from 5 samples."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.177,
+                0.244,
+                0.824,
+                0.341
+              ],
+              "image_path": "images/page_24_table_3.jpg",
+              "content": "<table><tr><td colspan=\"2\">Aspirin</td><td colspan=\"2\">Benzene</td><td colspan=\"2\">Ethanol</td><td colspan=\"2\">Malonaldehyde</td></tr><tr><td>ADE</td><td>FDE</td><td>ADE</td><td>FDE</td><td>ADE</td><td>FDE</td><td>ADE</td><td>FDE</td></tr><tr><td>0.107±0.005</td><td>0.193±0.016</td><td>0.023±0.001</td><td>0.039±0.004</td><td>0.115±0.012</td><td>0.209±0.035</td><td>0.107±0.010</td><td>0.176±0.025</td></tr><tr><td colspan=\"2\">Naphthalene</td><td colspan=\"2\">Salicylic</td><td colspan=\"2\">Toluene</td><td colspan=\"2\">Uracil</td></tr><tr><td>ADE</td><td>FDE</td><td>ADE</td><td>FDE</td><td>ADE</td><td>FDE</td><td>ADE</td><td>FDE</td></tr><tr><td>0.064±0.002</td><td>0.087±0.007</td><td>0.083±0.004</td><td>0.120±0.012</td><td>0.083±0.004</td><td>0.121±0.011</td><td>0.074±0.003</td><td>0.099±0.009</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.172,
+            0.37,
+            0.487,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "C.5 More Discussions with Existing Works"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.172,
+            0.396,
+            0.828,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Below we discuss the unique challenges for designing GeoTDM compared with MID [12] and geometric diffusion models like GeoDiff [66] and GeoLDM [64], and how we tackle these challenges."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.171,
+            0.43,
+            0.828,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Modeling geometric trajectories.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Although MID can model trajectories, it leverages Trajectron++ [40] backbone which takes as input the position vectors through a Transformer network. It requires non-trivial effort to incorporate additional node features and edge features into MID, while for GeoTDM, we design a general backbone EGTN that can process geometric trajectories while preserving equivariance. Existing geometric diffusion models (e.g., GeoDiff and GeoLDM) never consider modeling the temporal dynamics and their backbone can only work on static (single-frame) geometric strctures."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.171,
+            0.534,
+            0.828,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Incorporating equivariance into temporal diffusion.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " While geometric diffusion models have discussed proper ways to inject equivariance into diffusion models, it is unclear how to preserve equivariance when each hidden variable in the diffusion process has an additional dimension of time. In this work, we formally define equivariance constraint we want to impose on the marginal distribution, and how to design the prior and transition kernel in order to fulfill the constraint, in the context where all hidden variables are geometric trajectories. This is technically very different from existing works (e.g., GeoDiff and GeoLDM) since the dimension of the data is fundamentally different, which leads to different analyses."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.171,
+            0.651,
+            0.827,
+            0.737
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Consideration of both conditional and unconditional generation scenarios.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " MID is only designed and evaluated in the conditional setting where the task is to forecast the future trajectory given initial frames. GeoDiff and GeoLDM only operate in the unconditional setting where the task is to generate the structure without any initial 3D structure information. In this work, we systematically discuss both unconditional and conditional generation for geometric trajectories, and elaborate on how to design the prior and transition kernel to meet the equivariance constraint."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.171,
+            0.741,
+            0.828,
+            0.812
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Parameterization of the learnable equivariant prior.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " In the conditional case, we propose to parameterize the equivariant prior with a lightweight EGTN. Such appraoch offers more flexibility in the equivariant prior, enabling optimizing it during training, which is also proved to be able to subsume existing center-of-mass (CoM) based parameterization (see Theorem A.4 in Appendix). Experiments in ablation studies also verify the superiority of such design."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.172,
+            0.816,
+            0.466,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We summarize the points above in Table 12."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.172,
+            0.851,
+            0.38,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "D More Visualizations"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.171,
+            0.884,
+            0.826,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We provide more visualizations in Fig. 5, 6, 8, 7, 9, and 10. Please refer to their captions for the detailed descriptions."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.489,
+            0.936,
+            0.51,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 25,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.178,
+            0.111,
+            0.824,
+            0.174
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.265,
+                0.088,
+                0.733,
+                0.104
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 12: Technical differences between GeoTDM and existing works."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.178,
+                0.111,
+                0.824,
+                0.174
+              ],
+              "image_path": "images/page_25_table_1.jpg",
+              "content": "<table><tbody><tr><td></td><td>Trajectory Equivariance</td><td>Conditional Unconditional Learnable Prior</td></tr><tr><td>MID [12]</td><td>✓</td><td>✓</td></tr><tr><td>GeoDiff [66], GeoLDM [64]</td><td>✓</td><td>✓</td></tr><tr><td>Our GeoTDM</td><td>✓ ✓</td><td>✓ ✓ ✓</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.192,
+            0.187,
+            0.808,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.192,
+                0.187,
+                0.808,
+                0.397
+              ],
+              "image_path": "images/page_25_image_2.jpg",
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.171,
+            0.415,
+            0.828,
+            0.5
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Figure 5: Uncurated samples of GeoTDM on MD17 dataset in the unconditional generation setup. From top-left to bottom-right are trajectories of the eight molecules: Aspirin, Benzene, Ethanol, Malonaldehyde, Naphthalene, Salicylic, Toluene, and Uracil. Five samples are displayed for each molecule. GeoTDM generates high quality samples. It well captures the vibrations and rotating behavior of the methyl groups in Aspirin and Ethanol. The bonds on the benzene ring are also more stable, aligning with findings in chemistry."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.198,
+            0.516,
+            0.799,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.198,
+                0.516,
+                0.799,
+                0.623
+              ],
+              "image_path": "images/page_25_image_4.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 5,
+              "bbox": [
+                0.368,
+                0.634,
+                0.629,
+                0.65
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 6: Samples from MD17 dataset."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 6,
+          "bbox": [
+            0.489,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "26"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 26,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.192,
+            0.122,
+            0.8,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.192,
+                0.122,
+                0.8,
+                0.769
+              ],
+              "image_path": "images/page_26_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.17,
+                0.774,
+                0.828,
+                0.881
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 7: Visualization of the diffusion trajectory at different diffusion steps. From top to bottom: Aspirin, Naphthalene, Salicylic, Uracil. For each molecule, the first row shows the unconditional generation process, where the model generates the trajectory from the invariant prior purely from the molecule graph without any conditioning structure. The second row refers to the conditional generation, where the model generates from the equivariant prior, conditioning on some given frames x[T"
+                },
+                {
+                  "type": "text",
+                  "content": "c",
+                  "styles": [
+                    "subscript"
+                  ]
+                },
+                {
+                  "type": "text",
+                  "content": "]c . Notably, the equivariant prior (see samples at "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\tau = \\mathcal{T}"
+                },
+                {
+                  "type": "text",
+                  "content": " in each second row) preserves some structural information encapsulated in "
+                },
+                {
+                  "type": "equation_inline",
+                  "content": "\\mathbf{X}_c^{[T_c]}"
+                },
+                {
+                  "type": "text",
+                  "content": " , thanks to our flexible parameterization."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.489,
+            0.935,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 27,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.219,
+            0.144,
+            0.273,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Condition"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.318,
+            0.145,
+            0.374,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prediction"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.411,
+            0.144,
+            0.483,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ground Truth"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.527,
+            0.145,
+            0.581,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Condition"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.626,
+            0.145,
+            0.682,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Prediction"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.718,
+            0.144,
+            0.791,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ground Truth"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.193,
+            0.158,
+            0.805,
+            0.393
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.193,
+                0.158,
+                0.805,
+                0.393
+              ],
+              "image_path": "images/page_27_image_6.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 7,
+              "bbox": [
+                0.172,
+                0.406,
+                0.828,
+                0.45
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 8: Uncurated samples of GeoTDM on MD17 dataset in the conditional forecasting setting. We highlight some regions of interest in red dashed boxes. GeoTDM delivers samples with very high accuracy while also capturing some stochasticity of the molecular dynamics."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.191,
+            0.56,
+            0.804,
+            0.801
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.191,
+                0.56,
+                0.804,
+                0.801
+              ],
+              "image_path": "images/page_27_image_8.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 9,
+              "bbox": [
+                0.17,
+                0.817,
+                0.828,
+                0.862
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 9: Visualization of data samples and generated samples by GeoTDM and SVAE in the unconditional setting on Charged Particles dataset. Nodes with color red and blue have the charge of +1/-1, respectively. Best viewed by zooming in."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 10,
+          "bbox": [
+            0.489,
+            0.936,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 28,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.193,
+            0.388,
+            0.804,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.193,
+                0.388,
+                0.804,
+                0.555
+              ],
+              "image_path": "images/page_28_image_0.jpg",
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.171,
+                0.569,
+                0.827,
+                0.613
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Figure 10: Visualization of predictions by GeoTDM and EGNN in the conditional setting on Charged Particles dataset. Nodes with color red and blue have the charge of +1/-1, respectively. Best viewed by zooming in."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.489,
+            0.935,
+            0.511,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": false,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}
