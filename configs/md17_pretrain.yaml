@@ -1,0 +1,63 @@
+data:
+  train:
+    root: 'data/md17'
+    molecule_name: 'uracil'
+    down_sample_every: 10
+    with_h: true
+    span: 30
+    mode: 'train'
+    project: true
+    subset_ratio: 0.2
+    subset_seed: 0
+
+  val:
+    root: 'data/md17'
+    molecule_name: 'uracil'
+    down_sample_every: 10
+    with_h: true
+    span: 30
+    mode: 'val'
+    force_length: 256
+    project: true
+
+wandb:
+  wandb_usr: 'mr_spongebob'
+  no_wandb: false
+  project: 'traj_md17'
+
+denoise_model:
+  n_layers: 6
+  node_dim: 30
+  edge_dim: 4
+  hidden_dim: 128
+  time_emb_dim: 32
+  act_fn: 'silu'
+  learn_ref_frame: false
+  n_layers_ref: 2
+  num_w: 20  # span - len(cond_mask): 30 - 10 = 20
+
+diffusion:
+  beta_schedule_name: 'linear'
+  num_timesteps: 100
+  mode: 'uncond'
+
+pretrain:
+  exp_name: 'pretrain_uracil_X20_tau4'
+  output_base_path: 'outputs/'
+  seed: 100
+  val_seed: 1234
+  tot_len: 20
+  tau: 4
+  sigma: 0.001
+  head_dim: 128
+  # per-channel mean/std of X_geom on the training subset (sigma=0), std floored at 0.01
+  norm_mean: [1.21385, 1.04197, -0.00135]
+  norm_std: [0.12078, 1.04206, 0.01549]
+  num_epochs: 4000
+  batch_size: 512
+  eval_batch_size: 256
+  lr: 0.0004
+  save_model: true
+  save_every_epoch: 500
+  eval_every_epoch: 100
+  log_every_step: 20
