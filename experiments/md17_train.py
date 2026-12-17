@@ -20,6 +20,7 @@ sys.path.append('./')
 from experiments.fixddp import DistributedSamplerNoDuplicate
 from datasets.md17 import MD17Traj
 from models.EGTN import EGTN
+from models.pretrain import load_pretrained_backbone
 from diffusion.GeoTDM import GeoTDM, ModelMeanType, ModelVarType, LossType
 from utils.misc import set_seed, gather_across_gpus
 
@@ -62,6 +63,11 @@ def run(rank, world_size, args):
 
     # Init model and optimizer
     denoise_network = EGTN(**config.denoise_model).to(rank)
+    pretrained_ckpt = config.train.get('pretrained_ckpt', None)
+    if pretrained_ckpt:
+        load_pretrained_backbone(denoise_network, pretrained_ckpt)
+        if rank == 0:
+            print(f'Loaded pretrained backbone from {pretrained_ckpt}')
     if world_size > 1:
         denoise_network = DistributedDataParallel(denoise_network, device_ids=[rank])
     diffusion = GeoTDM(denoise_network=denoise_network,
@@ -91,6 +97,7 @@ def run(rank, world_size, args):
 
     best_val_nll, best_val_mse = 1e10, 1e10
     reduce_placeholder = CatMetric()
+    diverged = False
 
     if rank == 0:
         progress_bar = tqdm(total=num_epochs)
@@ -132,6 +139,16 @@ def run(rank, world_size, args):
             loss = training_losses['loss']  # [BN]
             loss = global_mean_pool(loss, data.batch)  # [B]
 
+            nonfinite = (~torch.isfinite(loss)).any().to(rank)
+            if world_size > 1:
+                dist.all_reduce(nonfinite, op=dist.ReduceOp.SUM)
+            if nonfinite.item() > 0:
+                if rank == 0:
+                    print(f'Non-finite training loss at epoch {epoch}, step {tot_step}; stopping early.')
+                    wandb.log({"Non-finite loss step": tot_step}, commit=True, step=tot_step)
+                diverged = True
+                break
+
             step_loss_synced = gather_across_gpus(loss, reduce_placeholder).mean().item()
             if rank == 0 and tot_step % config.train.log_every_step == 0:
                 wandb.log({"Step train loss": step_loss_synced}, commit=True, step=tot_step)
@@ -146,6 +163,9 @@ def run(rank, world_size, args):
             nn.utils.clip_grad_norm_(denoise_network.parameters(), 1.0)
             optimizer.step()
             optimizer.zero_grad()
+
+        if diverged:
+            break
 
         train_loss_epoch = gather_across_gpus(train_loss_epoch, reduce_placeholder).sum().item()
         counter = gather_across_gpus(counter, reduce_placeholder).sum().item()
@@ -352,6 +372,8 @@ def run(rank, world_size, args):
         dist.destroy_process_group()
     if rank == 0:
         progress_bar.close()
+        if diverged:
+            print(f'Training stopped early at epoch {epoch}; best checkpoint kept.')
 
 
 def main():
