@@ -79,11 +79,8 @@ def run(rank, world_size, args):
             mode = 'disabled'
         else:
             mode = 'online'
-        settings = {'_disable_stats': True}
-        if config.wandb.get('base_url'):  # e.g. a local W&B server
-            settings['base_url'] = config.wandb.base_url
         kwargs = {'entity': config.wandb.wandb_usr, 'name': config.train.exp_name, 'project': config.wandb.project,
-                  'config': params, 'settings': wandb.Settings(**settings), 'mode': mode}
+                  'config': params, 'settings': wandb.Settings(_disable_stats=True), 'mode': mode}
         wandb.init(**kwargs)
         wandb.save('*.txt')
 
