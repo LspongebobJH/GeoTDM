@@ -24,7 +24,7 @@ class MD17Traj(TrajDataset):
     split_ratio = [0.6, 0.2, 0.2]
 
     def __init__(self, root, molecule_name, with_h, down_sample_every, span, force_reprocess=False, force_length=None,
-                 mode=None, return_index=False, project=False):
+                 mode=None, return_index=False, project=False, subset_ratio=1.0, subset_seed=0):
         assert molecule_name in self.molecules_to_download_files
         self.molecule_name = molecule_name
         self.force_length = force_length
@@ -39,8 +39,17 @@ class MD17Traj(TrajDataset):
         self.down_sample_every = down_sample_every
         self.sample_interval = None
         self.project = project
+        self.subset_ratio = float(subset_ratio)
+        self.subset_seed = int(subset_seed)
+        assert 0.0 < self.subset_ratio <= 1.0
         name = molecule_name if not with_h else molecule_name + '_h'
         super().__init__(root, name, force_reprocess)
+        self._subset_indices = None
+        if self.subset_ratio < 1.0:
+            n_subset = int(round(self._base_len * self.subset_ratio))
+            assert 1 <= n_subset <= self._base_len
+            g = torch.Generator().manual_seed(self.subset_seed)
+            self._subset_indices = torch.randperm(self._base_len, generator=g)[:n_subset]
         print(f'{name} using {len(self)} data points.')
 
     def processed_file(self):
@@ -110,20 +119,24 @@ class MD17Traj(TrajDataset):
         self.v = self.v[idx]
 
         _len = self.x.size(0) - self.span + 1
-        _num = len(self)
-        self.sample_interval = _len // _num
-        print('Sample interval:', self.sample_interval)
-        assert self.sample_interval >= 1
-        assert (len(self) - 1) * self.sample_interval < _len
-
-    def __len__(self):
         _num = 5000 if self.mode == 'train' else 1000
         if self.force_length is not None:
             _num = min(self.force_length, _num)
-        _num = min(_num, self.x.size(0) - self.span + 1)
-        return _num
+        _num = min(_num, _len)
+        self._base_len = _num
+        self.sample_interval = _len // _num
+        print('Sample interval:', self.sample_interval)
+        assert self.sample_interval >= 1
+        assert (_num - 1) * self.sample_interval < _len
+
+    def __len__(self):
+        if getattr(self, '_subset_indices', None) is not None:
+            return len(self._subset_indices)
+        return self._base_len
 
     def __getitem__(self, idx):  # return a TrajData
+        if getattr(self, '_subset_indices', None) is not None:
+            idx = int(self._subset_indices[idx])
         idx_start = idx * self.sample_interval
         idx_end = idx_start + self.span
         x = self.x[idx_start: idx_end]  # [_T, N, 3]
