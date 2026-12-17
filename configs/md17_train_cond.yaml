@@ -29,6 +29,7 @@ wandb:
   wandb_usr: 'YOUR_USER_NAME'
   no_wandb: true
   project: 'traj_md17'
+  base_url: 'http://localhost:8080'  # local W&B server; remove to use wandb cloud
 
 denoise_model:
   n_layers: 6
