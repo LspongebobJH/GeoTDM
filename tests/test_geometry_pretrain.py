@@ -8,6 +8,7 @@ from models.geometry import (
     compute_geometry_features,
     compute_temporal_geometry,
 )
+from models.pretrain import GeometryHead, load_pretrained_backbone
 
 DATA_ROOT = 'data/md17'
 DATA_KW = dict(root=DATA_ROOT, molecule_name='uracil', with_h=True,
@@ -122,6 +123,39 @@ class TestGeometry(unittest.TestCase):
         single = compute_temporal_geometry(self.x, self.v, self.structure, self.batch, tau=2, sigma=0.0)
         self.assertTrue(torch.allclose(geom[:12], single, atol=1e-6))
         self.assertTrue(torch.allclose(geom[12:], single, atol=1e-6))
+
+
+class TestGeometryHead(unittest.TestCase):
+    def test_output_shape_and_grad(self):
+        torch.manual_seed(0)
+        head = GeometryHead(hidden_dim=128, tau=4, n_features=3, head_dim=128)
+        h = torch.randn(24, 128, 20, requires_grad=True)
+        out = head(h)
+        self.assertEqual(out.shape, (24, 20, 4, 3))
+        out.square().mean().backward()
+        self.assertIsNotNone(h.grad)
+        self.assertTrue(torch.isfinite(h.grad).all())
+        self.assertTrue(all(p.grad is not None and torch.isfinite(p.grad).all()
+                            for p in head.parameters()))
+
+
+class TestCheckpointLoad(unittest.TestCase):
+    def test_load_pretrained_backbone(self):
+        import tempfile, os
+        from models.EGTN import EGTN
+        model_cfg = dict(n_layers=1, node_dim=30, edge_dim=4, hidden_dim=16,
+                         time_emb_dim=8, act_fn='silu', learn_ref_frame=False,
+                         n_layers_ref=1, num_w=20)
+        torch.manual_seed(0)
+        src = EGTN(**model_cfg)
+        head = GeometryHead(hidden_dim=16, tau=4, n_features=3, head_dim=16)
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, 'ckpt.pt')
+            torch.save({'backbone': src.state_dict(), 'head': head.state_dict()}, path)
+            dst = EGTN(**model_cfg)
+            load_pretrained_backbone(dst, path)
+            for k, v in src.state_dict().items():
+                self.assertTrue(torch.equal(v, dst.state_dict()[k]))
 
 
 if __name__ == '__main__':
